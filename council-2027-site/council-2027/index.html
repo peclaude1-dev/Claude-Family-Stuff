@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annual Council Board Meeting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday + occasion: a sisters' getaway dressed up as an official meeting, warm and a little cheeky
+   IDEA the board-meeting packet: agenda, motions on the floor, member dues, minutes, all printed on a beach day
+   PICTURE the RIU resort photo full-bleed (drawn sea-and-sand scene until photos are added), meeting stamp in its corner
+   COLOUR white ground, Caribbean sea #00a3ad dominant, deep lagoon #073b3a ink and bands, hibiscus #e23e6c accent, sun #ffc93c small
+   TYPE DM Serif Display for titles, Figtree for everything else
+   LAYOUT plane intro, hero photo with title bottom-left and the meeting-packet menu under the stamp; fly-in stage into the resort, hallway to the room; phone stacks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#061c1c);--ink:light-dark(#0b2a29,#e7f4f2);--mute:light-dark(#4b6463,#9fbcb9);
+--sea:light-dark(#00a3ad,#2cc3cc);--deep:light-dark(#073b3a,#0c2f2e);--hib:light-dark(#d8335f,#ff6f95);--sun:#ffc93c;
+--card:light-dark(#f2fafa,#0b2827);--line:light-dark(#d3e7e6,#1d4644);--warn:light-dark(#fff3d1,#3a2f0c);--bad:light-dark(#fde4ea,#3d1520)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,44px)}
+h3{font-size:22px}
+a{color:var(--sea)}
+p{margin:.4em 0}
+.wrap{max-width:1140px;margin:0 auto}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.lede{color:var(--mute);max-width:68ch}
+.small{font-size:14px;color:var(--mute)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+/* hero */
+.hero{position:relative;min-height:min(86svh,760px);display:grid;align-items:end;color:#fff;background:#0b6f78;overflow:hidden}
+.hero svg.scene,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero.noimg img{display:none}
+.hero:not(.noimg) svg.scene{display:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,30,30,0) 30%,rgba(4,30,30,.78) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 max(5vw,16px) clamp(24px,4vw,48px);max-width:1240px;margin:0 auto;width:100%}
+.hero h1{font-size:clamp(40px,7vw,84px);max-width:13ch}
+.hero .where{font-size:clamp(17px,2vw,20px);margin:.6em 0 1.2em;max-width:52ch}
+.stamp{position:absolute;z-index:2;top:clamp(16px,3vw,32px);right:max(5vw,16px);width:clamp(104px,13vw,150px);aspect-ratio:1;border-radius:50%;border:3px solid #fff;display:grid;place-items:center;text-align:center;transform:rotate(-9deg);font-weight:800;line-height:1.15;font-size:clamp(12px,1.3vw,15px);padding:12px;background:rgba(226,62,108,.88);box-shadow:0 0 0 6px rgba(255,255,255,.25)}
+.stamp b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(20px,2.4vw,28px)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;max-width:900px}
+.fig1{background:rgba(255,255,255,.14);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:12px 16px}
+.fig1 .k{font-size:14px;opacity:.92}
+.fig1 .v{font-family:"DM Serif Display",serif;font-size:clamp(28px,3.4vw,38px);line-height:1.1}
+.credit{position:absolute;z-index:2;left:max(5vw,16px);bottom:6px;font-size:12px;opacity:.85}
+/* nav */
+nav.sec{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff}
+nav.sec .row{display:flex;gap:4px;overflow-x:auto;padding:6px max(5vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:none}
+nav.sec a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px}
+nav.sec a:hover,nav.sec a:focus-visible{background:rgba(255,255,255,.14);outline:none}
+/* gallery */
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-top:20px}
+.ph{scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/2;background:linear-gradient(160deg,#7fd8dc,#00a3ad 60%,#f3dfae 61%,#f7e6bd)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.noimg img{display:none}
+.ph span{position:absolute;left:10px;bottom:10px;background:rgba(4,30,30,.78);color:#fff;font-weight:600;font-size:14px;padding:5px 10px;border-radius:999px}
+.galnav{display:flex;gap:8px;margin-top:10px}
+button,.btn{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:10px 16px;border-radius:12px;border:2px solid var(--sea);background:var(--sea);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button:hover{filter:brightness(1.07)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+button:disabled{opacity:.45;cursor:not-allowed}
+select,input,textarea{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+textarea{width:100%;min-height:90px}
+/* venue */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);margin-top:22px}
+.ticks{list-style:none;padding:0;margin:10px 0}
+.ticks li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--line)}
+.ticks li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--sea)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.r,th.r{text-align:right}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line);white-space:nowrap}
+.tag.h24{background:var(--sea);color:#fff;border-color:var(--sea)}
+.tag.warn{background:var(--warn);border-color:#e7c35a}
+.tag.bad{background:var(--bad);border-color:var(--hib);color:var(--hib)}
+.tag.ok{background:color-mix(in srgb,var(--sea) 18%,var(--bg));border-color:var(--sea)}
+.scroll{overflow-x:auto}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(14px,2.4vw,22px)}
+/* agenda */
+.days{display:grid;gap:14px;margin-top:22px}
+.day{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;border-top:2px solid var(--deep);padding-top:12px}
+.day .dl{font-family:"DM Serif Display",serif;font-size:26px;line-height:1.1}
+.day .dl small{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--mute)}
+.it{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:6px 0}
+.it .t{font-weight:800;color:var(--sea);white-space:nowrap;font-variant-numeric:tabular-nums}
+.it.ex{background:color-mix(in srgb,var(--hib) 9%,var(--bg));border-left:4px solid var(--hib);padding:8px 10px;border-radius:0 10px 10px 0}
+.it.ex .t{color:var(--hib)}
+.it.free .t{color:var(--mute)}
+.flag{margin-top:6px;padding:8px 12px;border-radius:10px;background:var(--bad);color:var(--ink);font-weight:600;font-size:15px}
+/* motions */
+.exgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-top:18px}
+.ex{border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
+.ex h3{font-size:22px}
+.ex .price{font-weight:800;font-size:20px;color:var(--hib)}
+.ex dl{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 10px;margin:6px 0;font-size:15px}
+.ex dt{color:var(--mute)}
+.ex dd{margin:0}
+.ex ul{margin:4px 0 0;padding-left:18px;font-size:15px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 12px}
+.tabs button{background:transparent;color:var(--ink);border-color:var(--line)}
+.tabs button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.rank{display:grid;grid-template-columns:44px minmax(0,1.6fr) minmax(0,1fr);gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.rank .n{width:40px;height:40px;border-radius:50%;background:var(--sea);color:#fff;display:grid;place-items:center;font-weight:800}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.status{font-size:14px;color:var(--mute)}
+.bar{height:12px;border-radius:6px;background:var(--sea)}
+.barrow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) 56px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.tie{color:var(--hib);font-weight:700;font-size:13px}
+/* dues */
+.who{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.duegrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.next{background:var(--deep);color:#fff;border-radius:16px;padding:20px}
+.next .v{font-family:"DM Serif Display",serif;font-size:46px;line-height:1}
+.next small{opacity:.85}
+tr.now td{background:color-mix(in srgb,var(--sun) 22%,var(--bg))}
+.costs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.costs label{display:grid;gap:4px;font-size:14px;color:var(--mute);font-weight:600}
+.meter{height:16px;border-radius:8px;background:var(--line);overflow:hidden;margin:8px 0}
+.meter i{display:block;height:100%;background:var(--sea)}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+footer{background:var(--deep);color:#d9efed}
+footer a{color:#fff}
+.chair{border:2px dashed var(--hib)}
+@media(max-width:860px){.two,.duegrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ .day{grid-template-columns:minmax(0,1fr);gap:6px}
+ .it{grid-template-columns:78px minmax(0,1fr)}
+ .rank{grid-template-columns:40px minmax(0,1fr)}
+ .rank select.d{grid-column:2}
+ .barrow{grid-template-columns:minmax(0,1fr) 56px}.barrow .bw{grid-column:1/3;order:3}
+ table{font-size:14px}th,td{padding:7px 5px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:600;text-align:left}
+ .stamp{display:none}
+}
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;overflow:hidden;background:#7cc9df}
+#intro.gone{display:none}
+.ibg{position:absolute;inset:-4%;background:#7cc9df center/cover no-repeat;transform:scale(1.04);animation:push 6s ease-out forwards}
+@keyframes push{to{transform:scale(1.14)}}
+.ihaze{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 18%,rgba(255,244,214,.55),transparent 45%),linear-gradient(180deg,rgba(255,255,255,.18),transparent 40%,rgba(0,40,60,.25))}
+.itxt{position:absolute;left:max(5vw,16px);top:clamp(18px,6vh,60px);color:#fff;text-shadow:0 2px 18px rgba(0,30,40,.55);font-family:"DM Serif Display",serif;font-size:clamp(30px,5vw,58px);line-height:1.05;max-width:min(760px,90vw)}
+.itxt small{display:block;font-family:Figtree,sans-serif;font-weight:700;font-size:clamp(14px,1.6vw,18px);margin-top:12px;letter-spacing:0}
+#intro .skip{position:absolute;right:16px;bottom:16px;background:rgba(255,255,255,.85);color:#073b3a;border-color:#fff}
+#iplane{position:fixed;left:0;top:0;z-index:101;width:min(1300px,115vw);max-width:none;pointer-events:none;transform-origin:50% 50%;opacity:0;will-change:transform,opacity,filter;filter:drop-shadow(0 30px 30px rgba(0,20,30,.35))}
+#iplane.gone{display:none}
+body.lock{overflow:hidden}
+/* hero with side menu */
+.hero{display:block;min-height:0}
+.hero img{transform:scale(1.08);transition:transform 2.4s cubic-bezier(.2,.6,.2,1)}
+body.landed .hero img{transform:scale(1)}
+.hero .in{position:relative;z-index:2;min-height:min(92svh,820px);display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:clamp(20px,4vw,56px);padding:clamp(16px,3vw,32px) max(5vw,16px) clamp(28px,4vw,48px);max-width:1240px;margin:0 auto}
+.hero .lead{align-self:end}
+.hero .side{align-self:start;display:flex;flex-direction:column;align-items:center;gap:18px;padding-top:6px}
+.stamp{position:static;transform:rotate(-9deg);width:150px}
+.hmenu{width:100%;display:flex;flex-direction:column;background:rgba(4,40,40,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:10px}
+.hmenu p,#drawer p{margin:2px 10px 6px;font-size:13px;font-weight:700;opacity:.8}
+.hmenu a{color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:10px 12px;border-radius:10px;display:flex;align-items:center;gap:10px;min-height:44px}
+.hmenu a::before,#drawer a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sun);flex:none}
+.hmenu a:hover,.hmenu a:focus-visible{background:rgba(255,255,255,.16);outline:none}
+#fab{position:fixed;top:12px;right:12px;z-index:60;border-radius:999px;background:var(--deep);border-color:var(--deep);box-shadow:0 6px 20px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .3s}
+#fab.show{opacity:1;pointer-events:auto}
+#drawer{position:fixed;top:64px;right:12px;z-index:61;width:min(260px,calc(100vw - 24px));background:var(--deep);color:#fff;border-radius:16px;padding:10px;display:flex;flex-direction:column;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+#drawer[hidden]{display:none}
+#drawer a{color:#fff;text-decoration:none;font-weight:700;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center;gap:10px}
+#drawer a:hover,#drawer a:focus-visible{background:rgba(255,255,255,.14);outline:none}
+/* fly-in */
+.fly{height:360vh;position:relative;background:#06302f}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:1100px;display:grid;place-items:center;background:radial-gradient(120% 90% at 50% 100%,#0c5d5c,#052625)}
+.aer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:40% 36%;will-change:transform,opacity}
+.flycap{position:absolute;left:max(5vw,16px);top:clamp(14px,4vh,40px);z-index:3;color:#fff;max-width:min(560px,90vw);text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.flycap h3{font-size:clamp(28px,4vw,44px)}
+.flycap p{font-weight:600;opacity:.9}
+.cards{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,22px);width:min(980px,92vw,calc((100svh - 230px) * 1.45));transform-style:preserve-3d;margin-top:clamp(40px,8vh,90px)}
+.c3{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:3/2;position:relative;box-shadow:0 24px 50px rgba(0,0,0,.45);opacity:0;will-change:transform,opacity;background:linear-gradient(160deg,#7fd8dc,#00a3ad 60%,#f3dfae 61%)}
+.c3 img{width:100%;height:100%;object-fit:cover;display:block}
+.c3.noimg img{display:none}
+.c3 span{position:absolute;left:10px;bottom:10px;background:rgba(4,30,30,.8);color:#fff;font-weight:700;font-size:14px;padding:5px 11px;border-radius:999px}
+.seeroom{position:absolute;z-index:4;bottom:clamp(16px,5vh,44px);left:50%;transform:translateX(-50%);background:var(--hib);border-color:var(--hib);font-size:17px;padding:14px 28px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.seeroom.show{opacity:1;pointer-events:auto}
+.phcred{position:absolute;right:12px;bottom:8px;z-index:3;color:#fff;font-size:12px;opacity:.75}
+/* arrival */
+.arrive{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#06302f;display:grid;place-items:center;perspective:1100px}
+.arrive .ent,.arrive .lob{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform,opacity}
+.arrive .lob{opacity:0}
+.arrive .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,30,30,.55),rgba(4,30,30,.15) 35%,rgba(4,30,30,.2));pointer-events:none}
+#car{position:absolute;left:0;bottom:6%;width:min(860px,74vw);max-width:none;z-index:2;will-change:transform,filter;filter:drop-shadow(0 22px 16px rgba(0,0,0,.5));opacity:0}
+.arrive .replay{position:absolute;left:max(5vw,16px);bottom:16px;z-index:4;background:rgba(255,255,255,.85);color:#073b3a;border-color:#fff;border-radius:999px;opacity:0;transition:opacity .4s}
+.arrive .replay.show{opacity:1}
+.arrive .cards{opacity:1}
+/* hallway */
+#hall{position:fixed;inset:0;z-index:90;background:#120d09;color:#fff}
+#hall[hidden]{display:none}
+.hview{position:absolute;inset:0;perspective:520px;perspective-origin:50% 46%;overflow:hidden}
+.corr{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
+.pl{position:absolute;left:0;top:0;transform-origin:0 0;backface-visibility:visible}
+.wall{background:radial-gradient(ellipse at 50% 0,rgba(255,214,150,.55),transparent 62%) 0 0/700px 46% repeat-x,repeating-linear-gradient(90deg,transparent 0 420px,#6e4529 420px 430px,#94603b 430px 560px,#6e4529 560px 570px,transparent 570px 900px) 0 100%/900px 76% repeat-x,linear-gradient(#f6ecdb,#e6d3b2)}
+.floor{background:linear-gradient(90deg,#c9a14a 0 5%,transparent 5% 95%,#c9a14a 95%),repeating-linear-gradient(0deg,#0e6a6e 0 90px,#0a565a 90px 180px)}
+.ceil{background:radial-gradient(ellipse at 50% 50%,#fff6d8 0 9%,transparent 10%) 0 0/100% 520px repeat-y,#efe4d1}
+.endw{background:linear-gradient(#f6ecdb,#e6d3b2)}
+.door{background:linear-gradient(90deg,rgba(0,0,0,.18),transparent 8%,transparent 92%,rgba(0,0,0,.18)),linear-gradient(#a26b43,#7c4f2f);border:6px solid #5e3a22;transform-origin:0 50%;transition:transform 1.1s cubic-bezier(.5,0,.3,1);display:grid;place-items:center}
+.door b{font-family:"DM Serif Display",serif;font-weight:400;color:#f1d08a;font-size:18px;border:2px solid #c9a14a;padding:4px 12px;border-radius:6px;background:rgba(0,0,0,.18)}
+.door i{position:absolute;right:12%;top:52%;width:12px;height:12px;border-radius:50%;background:#e9c46a}
+.roompic{background:#5c4630 center/cover no-repeat}
+.hvig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 40%,rgba(0,0,0,.55))}
+.hcap{position:absolute;left:0;right:0;bottom:clamp(16px,5vh,40px);text-align:center;font-weight:700;font-size:17px;text-shadow:0 2px 10px rgba(0,0,0,.6);margin:0}
+.roomview{position:absolute;inset:0;background:var(--bg);color:var(--ink);opacity:0;pointer-events:none;transition:opacity .7s;overflow:auto}
+.roomview.show{opacity:1;pointer-events:auto}
+.rv-in{max-width:1180px;margin:0 auto;padding:clamp(56px,7vh,80px) max(4vw,16px) 32px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:start}
+.rv-main{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/2;background:linear-gradient(160deg,#e9d8b8,#c7a77a)}
+.rv-main img{width:100%;height:100%;object-fit:cover;display:block}
+.rv-empty{position:absolute;inset:0;display:none;place-items:center;font-weight:700;color:#5c4630}
+.rv-main.empty img{display:none}.rv-main.empty .rv-empty{display:grid}
+.rv-thumbs{display:flex;gap:8px;margin:12px 0}
+.rv-thumbs button{padding:0;border-radius:10px;overflow:hidden;width:84px;height:56px;border:3px solid transparent;background:var(--card)}
+.rv-thumbs button[aria-pressed=true]{border-color:var(--hib)}
+.rv-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.hclose{position:absolute;top:12px;right:12px;z-index:5;background:rgba(255,255,255,.9);color:#073b3a;border-color:#fff;border-radius:999px;width:48px;padding:0}
+@media(max-width:860px){.rv-in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+ .hero .in{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:20px}
+ .hero .lead{order:1;padding-top:30vh}
+ .hero .side{order:2;flex-direction:row;align-items:center;gap:14px}
+ .stamp{display:grid!important;width:96px;flex:none;font-size:11px;padding:8px}
+ .stamp b{font-size:19px}
+ .hmenu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
+ .hmenu p{grid-column:1/3}
+ .hmenu a{font-size:15px;padding:8px}
+ .cards{margin-top:70px}
+}
+@media(prefers-reduced-motion:reduce){#intro,#iplane{display:none}.hero img{transform:none;transition:none}#intro .cl1,#intro .cl2{animation:none}.door{transition:none}}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px;margin-top:20px}
+.motion h3{margin:10px 0 6px}
+.mvotes{display:grid;gap:8px;margin-top:12px}
+.mv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.mv .seg{display:flex;gap:4px;flex-wrap:wrap}
+.mv .seg button{min-height:40px;padding:6px 12px;font-size:14px;background:transparent;color:var(--ink);border-color:var(--line)}
+.mv .seg button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.mv .seg button.nay[aria-pressed=true]{background:var(--hib);border-color:var(--hib)}
+.mresult{font-weight:800;margin-top:10px}
+.chg{border-top:1px solid var(--line);padding:10px 0}
+.chg p{margin:2px 0}
+.chg .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.chg .row button{min-height:40px;padding:6px 12px;font-size:14px}
+.pager{padding-block:24px 40px}
+.pager-in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a.btn{text-decoration:none;display:inline-flex;align-items:center;border-radius:999px}
+a.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+[hidden]{display:none!important}
+.rv-in{max-width:1240px;margin:0 auto;padding:clamp(60px,8vh,80px) max(3vw,12px) 32px;display:block}
+.rv-main{position:relative;border-radius:18px;overflow:hidden;width:100%;height:min(72vh,calc((100vw - 24px)*.6667));max-height:820px;background:linear-gradient(160deg,#e9d8b8,#c7a77a)}
+.rv-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;padding:0;border-radius:50%;background:rgba(255,255,255,.85);color:#073b3a;border-color:#fff;font-size:28px;line-height:1}
+.rv-nav.prev{left:12px}.rv-nav.next{right:12px}
+.rv-main.empty .rv-nav{display:none}
+.rv-thumbs{justify-content:center}
+.rv-info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(16px,3vw,40px);margin-top:8px;align-items:start}
+.rv-info h2{margin-bottom:6px}
+@media(max-width:760px){.rv-info{grid-template-columns:minmax(0,1fr)}.rv-main{height:auto;aspect-ratio:3/2}}
+/* photo hallway */
+.hphoto{position:absolute;inset:0;overflow:hidden;display:none;background:#1a120b}
+.hphoto.on{display:block}
+.hscene{position:absolute;left:50%;top:50%;transform-origin:49.52% 42.3%;will-change:transform}
+.hscene>img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.plq{position:absolute;transform-origin:50% 50%;background:linear-gradient(180deg,#e9cf8d,#b8913f 55%,#d9b867);color:#3a2706;font-family:"DM Serif Display",Georgia,serif;font-weight:400;border-radius:.15em;box-shadow:0 .05em .15em rgba(0,0,0,.55),inset 0 0 0 .04em rgba(255,240,200,.7);display:grid;place-items:center;line-height:1;white-space:nowrap}
+.edoor{position:absolute;perspective:900px;overflow:visible}
+.edoor .room{position:absolute;inset:0;background:#6b5238 center/cover no-repeat}
+.edoor .leaf{position:absolute;inset:0;transform-origin:0 50%;transition:transform 1.2s cubic-bezier(.5,0,.3,1);box-shadow:0 0 0 rgba(0,0,0,0)}
+.edoor .leaf .plq{left:50%;top:30%;transform:translate(-50%,-50%)}
+/* meeting book */
+.desk{background:radial-gradient(ellipse at 50% 30%,rgba(255,222,170,.28),transparent 60%),repeating-linear-gradient(92deg,#3b2414 0 9px,#45291a 9px 15px,#3a2213 15px 26px,#4a2d1b 26px 31px),#3d2515;padding:clamp(20px,4vh,48px) max(3vw,12px) 28px}
+.deskin{max-width:1280px;margin:0 auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.bookstage{display:grid;place-items:center;perspective:2400px;min-height:calc(var(--H) + 20px)}
+.book{position:relative;width:calc(var(--P) * 2);height:var(--H);transition:transform 1.1s cubic-bezier(.5,0,.3,1)}
+.book.closed{transform:translateX(calc(var(--P) * -.5))}
+.book.narrow{width:var(--P)}
+.book.narrow.closed{transform:none}
+.bpage{position:absolute;top:0;width:var(--P);height:var(--H);background:linear-gradient(90deg,#efe6d2,#fbf7ee 7%,#fdfaf3 60%,#f4ecdc);color:#2b2118;border-radius:2px 10px 10px 2px;box-shadow:0 1px 0 #e2d6bd,0 2px 0 #f1e8d6,0 3px 0 #ddd0b4,0 18px 40px rgba(0,0,0,.45)}
+.bpage.left{background:linear-gradient(270deg,#efe6d2,#fbf7ee 7%,#fdfaf3 60%,#f4ecdc);border-radius:10px 2px 2px 10px}
+.pR2{left:var(--P)}
+.book.narrow .pR2{left:0}
+.pin{position:absolute;inset:0;overflow:auto;padding:clamp(18px,3vw,34px) clamp(16px,2.6vw,32px) 52px;font-size:14px;line-height:1.45;color:#2b2118}
+.pin h3{font-size:clamp(22px,2.4vw,30px);color:#0b2a29;margin:2px 0 6px}
+.pin .small{color:#6a5a48}
+.kick{margin:0;font-size:12px;font-weight:800;color:#a07c35;letter-spacing:.02em}
+.pno{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:"DM Serif Display",serif;color:#9b8a72;font-size:14px}
+.leaf,.cover{position:absolute;top:0;left:var(--P);width:var(--P);height:var(--H);transform-origin:0 50%;transform-style:preserve-3d;transition:transform 1.15s cubic-bezier(.55,.05,.3,1),opacity .4s}
+.book.narrow .leaf,.book.narrow .cover{left:0}
+.leaf{z-index:3}.cover{z-index:5}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.back{transform:rotateY(180deg)}
+.face.back.bpage{left:0}
+.leather{border-radius:4px 14px 14px 4px;background:radial-gradient(ellipse at 35% 25%,rgba(255,255,255,.10),transparent 55%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(90deg,#082826 0 5%,#0e3a37 9%,#0f403c 60%,#0b3330);box-shadow:inset 0 0 0 2px rgba(0,0,0,.35),inset 10px 0 18px rgba(0,0,0,.45),0 24px 50px rgba(0,0,0,.55);display:grid;place-items:center;cursor:pointer}
+.stitch{position:absolute;inset:16px 16px 16px 26px;border:2px dashed rgba(214,179,104,.55);border-radius:4px 10px 10px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;gap:6px}
+.foil{margin:0;background:linear-gradient(100deg,#8a6a2a 0%,#f3dc98 22%,#c79a3f 40%,#fff0b8 55%,#b5862f 72%,#e8c873 90%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 rgba(0,0,0,.55))}
+.foil.small1{font-weight:800;font-size:clamp(14px,1.6vw,18px);letter-spacing:.18em}
+.foil.big{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(30px,4.2vw,50px);line-height:1.05}
+.foil.yr{font-family:"DM Serif Display",serif;font-size:clamp(40px,5.6vw,72px);line-height:1}
+.foil.small2,.foil.small3{font-weight:700;font-size:clamp(12px,1.3vw,15px)}
+.crest{width:clamp(56px,6vw,74px);aspect-ratio:1;border-radius:50%;border:2px solid #d6b368;display:grid;place-items:center;margin:8px 0}
+.crest span{font-family:"DM Serif Display",serif;font-size:clamp(30px,3.4vw,42px);background:linear-gradient(120deg,#b5862f,#fff0b8,#c79a3f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.book::after{content:"";position:absolute;top:8%;bottom:8%;left:calc(var(--P) - 7px);width:14px;z-index:6;pointer-events:none;background:repeating-linear-gradient(180deg,transparent 0 22%,#cfd3d6 22% 25%,#8d9499 25% 27%,#e9ecee 27% 29%,transparent 29% 36%);opacity:0;transition:opacity .4s .6s}
+.book.narrow::after{display:none}
+.tabs2{display:flex;justify-content:space-between;gap:8px;margin-top:16px;flex-wrap:wrap}
+.ptab{font-size:14px;min-height:40px;padding:8px 14px;border-radius:999px;background:#0b3b39;border-color:#0b3b39;color:#fff;text-decoration:none;display:inline-flex;align-items:center;font-weight:700}
+.ptab.ghost{background:transparent;color:#0b3b39;border:2px solid #cdbf9f}
+.bookctl{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.bookctl button{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.bday{border-top:1.5px solid #0b3b39;padding:8px 0 6px}
+.bday h4{font-family:"DM Serif Display",serif;font-weight:400;font-size:19px;margin:0 0 4px;color:#0b2a29}
+.bday h4 small{font-family:Figtree,sans-serif;font-size:12px;color:#8a7760;margin-left:6px}
+.bit{display:grid;grid-template-columns:66px minmax(0,1fr);gap:6px;padding:2px 0}
+.bit .t{font-weight:800;color:#0b7f86;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bit.ex{background:rgba(216,51,95,.08);border-left:3px solid #d8335f;padding-left:6px;border-radius:0 6px 6px 0}
+.bit.ex .t{color:#c62b54}
+.bit.free .t{color:#9b8a72}
+.bflag{margin:4px 0;padding:6px 8px;border-radius:8px;background:#fde4ea;font-weight:700;font-size:13px}
+.mitem{padding:10px 0;border-top:1px solid #e1d5bb}
+.mitem .row1{display:flex;align-items:baseline;gap:8px}
+.mitem .nm{font-family:"DM Serif Display",serif;font-size:18px;color:#0b2a29}
+.mitem .dots{flex:1;border-bottom:2px dotted #c9b893;transform:translateY(-4px)}
+.mitem .pr{font-weight:800;color:#a07c35;white-space:nowrap}
+.mitem p{margin:3px 0}
+.mitem .meta{font-size:13px;color:#6a5a48}
+.mitem .note{font-size:12.5px;color:#7a2a3e}
+/* dues wallet: long clutch billfold */
+#walletfx{position:fixed;inset:0;z-index:85;background:radial-gradient(ellipse at 50% 40%,rgba(255,222,170,.22),transparent 60%),repeating-linear-gradient(92deg,#3b2414 0 9px,#45291a 9px 15px,#3a2213 15px 26px,#4a2d1b 26px 31px);transition:opacity .8s ease,transform .9s cubic-bezier(.6,0,.2,1)}
+#walletfx.out{opacity:0;transform:scale(1.5);pointer-events:none}
+.wstage{position:absolute;inset:0;display:grid;place-items:center;perspective:1800px}
+.wallet{--W:min(600px,82vw,calc((100vh - 150px) / .95));--H:calc(var(--W) * .46);position:relative;width:var(--W);height:var(--H);transform:scale(.03) rotate(-24deg);transition:transform 1.25s cubic-bezier(.2,.8,.25,1);transform-style:preserve-3d}
+.wallet.grow{transform:scale(1) rotate(0deg) rotateX(10deg)}
+.wallet.open{transform:translateY(calc(var(--H) * .5)) scale(1) rotateX(10deg)}
+.wright{position:absolute;inset:0;z-index:0;isolation:isolate;border-radius:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#0e3a37,#0a2f2c);box-shadow:inset 0 0 0 2px rgba(0,0,0,.35),0 30px 60px rgba(0,0,0,.55);overflow:hidden}
+.lining{position:absolute;left:4%;right:4%;top:6%;bottom:8%;border-radius:8px;background:repeating-linear-gradient(45deg,#c9a35a 0 2px,#b8914a 2px 6px);opacity:.55}
+.mcard{position:absolute;top:22%;width:28%;height:62%;border-radius:9px;color:#fff;padding:8px 10px;display:flex;flex-direction:column;font-size:clamp(10px,1.2vw,13px);transition:transform .7s cubic-bezier(.3,.7,.2,1);box-shadow:0 4px 10px rgba(0,0,0,.35);z-index:1}
+.mcard b{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.3em;line-height:1.1}
+.mcard small{opacity:.85}
+.mcard .chip{position:absolute;right:9px;top:9px;width:22px;height:16px;border-radius:4px;background:linear-gradient(135deg,#f3dc98,#b5862f)}
+.mcard.m1{left:5%;background:linear-gradient(135deg,#0b5d61,#14949c)}
+.mcard.m2{left:36%;background:linear-gradient(135deg,#c62b54,#e5577c)}
+.mcard.m3{left:67%;background:linear-gradient(135deg,#b88a34,#f1d88f 55%,#c99a42);color:#2b1d05}
+.mcard.m3 .chip{background:linear-gradient(135deg,#fff3c4,#9c7426)}
+.wallet.cards .mcard.m1{transform:translateY(-22%) rotate(-2deg)}
+.wallet.cards .mcard.m2{transform:translateY(-30%)}
+.wallet.cards .mcard.m3{transform:translateY(-22%) rotate(2deg)}
+.wpock{position:absolute;top:48%;bottom:6%;width:30%;border-radius:4px 4px 8px 8px;z-index:2;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#124541,#0b3330);box-shadow:0 -4px 8px rgba(0,0,0,.4),inset 0 2px 0 rgba(214,179,104,.35)}
+.wpock.p1{left:4%}.wpock.p2{left:35%}.wpock.p3{left:66%}
+.wflap{position:absolute;inset:0;transform-origin:50% 0;transform-style:preserve-3d;transition:transform 1.1s cubic-bezier(.55,.05,.3,1);z-index:5}
+.wallet.open .wflap{transform:rotateX(180deg)}
+.wcover{border-radius:12px}
+.wstitch{position:absolute;inset:10px;border:2px dashed rgba(214,179,104,.55);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.wcover .crest{width:clamp(44px,5vw,58px);margin:2px 0}
+.snap{position:absolute;left:50%;bottom:-6px;width:56px;height:30px;margin-left:-28px;border-radius:0 0 14px 14px;background:linear-gradient(180deg,#0a2f2c,#0e3a37);box-shadow:0 4px 8px rgba(0,0,0,.4)}
+.snap::after{content:"";position:absolute;left:50%;top:6px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,#c99a42 55%,#7d5a1e)}
+.face.back.winl{transform:rotateX(180deg)}
+.winl{border-radius:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(0deg,#0e3a37,#0a2f2c);box-shadow:inset 0 0 0 2px rgba(0,0,0,.35);overflow:hidden}
+.bill{position:absolute;left:10%;right:10%;top:14%;bottom:14%;border-radius:4px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 4px,transparent 4px 8px),linear-gradient(135deg,#cfe6d4,#9cc8ab);border:3px double #4d7a5c;color:#1f4430;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.bill span{font-weight:800;font-size:clamp(11px,1.2vw,13px)}
+.bill b{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(24px,3.2vw,38px);line-height:1.05}
+.bill small{font-size:clamp(10px,1.1vw,12px)}
+.wcap{position:absolute;left:0;right:0;top:clamp(14px,4vh,40px);text-align:center;color:#fff;font-family:"DM Serif Display",serif;font-size:clamp(22px,3vw,32px);margin:0;text-shadow:0 2px 12px rgba(0,0,0,.5);opacity:0;transition:opacity .6s}
+#walletfx.cap .wcap{opacity:1}
+#walletfx .skip{position:absolute;right:16px;bottom:16px;background:rgba(255,255,255,.85);color:#073b3a;border-color:#fff}
+#dues.reveal .wrap{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:600px){.wallet{--W:min(360px,88vw)}.mcard{padding:6px}.mcard small{display:none}}
+@media(prefers-reduced-motion:reduce){#walletfx{display:none}}
+
+.cover.open{transform:rotateY(-180deg)}
+.leaf.flipped{transform:rotateY(-180deg)}
+.book.narrow .cover.open{opacity:0;pointer-events:none}
+.book.narrow .leaf.flipped{opacity:0;pointer-events:none}
+.book.isopen::after{opacity:1}
+.bnotes{margin:6px 0 0;padding-left:18px}.bnotes li{margin:0 0 8px}
+.bsrc{margin:6px 0 0;padding-left:18px;font-size:13.5px}.bsrc li{margin:0 0 6px}
+.citem{padding:10px 0;border-top:1px solid #e1d5bb}
+.citem .row1{display:flex;align-items:baseline;gap:8px}
+.citem .box{width:18px;height:18px;flex:none;border:2px solid #0b3b39;border-radius:4px;display:grid;place-items:center;font-size:12px;font-weight:900;color:#fff;transform:translateY(3px)}
+.citem.paid .box{background:#0b7f86;border-color:#0b7f86}
+.citem.reserved .box{background:#e9c46a;border-color:#c99a42;color:#3a2706}
+.citem .nm{font-family:"DM Serif Display",serif;font-size:17px;color:#0b2a29}
+.citem .dots{flex:1;border-bottom:2px dotted #c9b893;transform:translateY(-4px)}
+.citem .pr{font-weight:800;color:#a07c35;white-space:nowrap}
+.citem p{margin:3px 0}.citem .meta{font-size:13px;color:#6a5a48}
+.citem select{min-height:38px;font-size:14px;padding:4px 8px;background:#fffdf7;color:#2b2118;border-color:#d6c8a8;margin-top:4px}
+#checkSum{display:flex;flex-wrap:wrap;gap:10px}
+#checkSum>p,#checkSum>.meter{flex-basis:100%;margin:2px 0}
+#checkSum .gl{flex:1;min-width:80px;background:#f3ead6;border-radius:10px;padding:10px;text-align:center}
+#checkSum .gl b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:34px;color:#0b2a29;line-height:1}
+#checkSum .gl span{font-size:13px;color:#6a5a48}
+#checkSum .nx{font-family:"DM Serif Display",serif;font-size:20px;color:#0b2a29}
+#checkSum .meter{background:#e6dcc4}
+.lmerge{margin-bottom:12px}
+.citem .box{cursor:pointer;padding:0;min-height:0;width:24px;height:24px;font-size:14px;background:#fffdf7;color:#fff;border:2px solid #0b3b39;border-radius:5px;transform:translateY(5px)}
+.citem .box:hover{border-color:#0b7f86}
+.crow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}
+.paidin{display:flex;align-items:center;gap:4px;font-size:13px;color:#6a5a48;font-weight:700}
+.paidin input{width:110px;min-height:38px;font-size:14px;padding:4px 8px;background:#fffdf7;color:#2b2118;border-color:#d6c8a8}
+body.viewer .chair,body.viewer #costs input,body.viewer #costs select,body.viewer #saveCosts{pointer-events:none}
+body.viewer .chair{opacity:.55}
+body.viewer #checkList select,body.viewer #checkList input,body.viewer #checkList .box{pointer-events:none;opacity:.75}
+.viewnote{display:none;font-size:13px;color:#6a5a48;font-weight:700;margin:6px 0 0}
+body.viewer .viewnote{display:block}
+.chaironly{display:none}body.chair .chaironly{display:block}
+#linkbar{position:sticky;top:0;z-index:90;background:#7a2e2e;color:#fff;font:700 14px Figtree,sans-serif;text-align:center;padding:10px 14px}
+body.guest #motions button,body.guest #motions textarea,body.guest #excursions #ballot select,body.guest #saveBallot,body.guest #joinBox input{pointer-events:none;opacity:.5}
+.mv .seg button[disabled]{cursor:default}
+.mrow{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;margin-top:8px}
+.cvotes{font-size:13px;color:#5a4a38;margin-top:6px}
+.deskrow{display:grid;grid-template-columns:120px 1fr auto;gap:10px;align-items:center;margin:8px 0}
+.deskrow input{width:100%}
+@media(max-width:620px){.deskrow{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="linkbar" hidden role="status">You're viewing the Council page without a personal link, so voting is off. Open the link Priscilla sent you.</div>
+
+<div id="intro" aria-label="Arrival animation">
+  <div class="ibg" id="ibg"></div>
+  <div class="ihaze"></div>
+  <div class="itxt"><span id="imsgT">Now boarding: The Council</span><small>Southwest · Memphis 6:25 am → Montego Bay 11:35 am · Tue, Sept 21, 2027</small></div>
+  <button class="ghost skip" id="skipIntro">Skip intro</button>
+</div>
+<img id="iplane" src="img/council-plane.png" alt="" aria-hidden="true">
+
+<header class="hero noimg" id="top">
+  <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43c6d3"/><stop offset="1" stop-color="#bff0ef"/></linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00a3ad"/><stop offset="1" stop-color="#29d0c6"/></linearGradient>
+      <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3b4"/><stop offset="1" stop-color="#e9c88a"/></linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sky)"/>
+    <path d="M0 520 Q400 500 800 520 T1600 515 V700 H0Z" fill="url(#sea)"/>
+    <path d="M0 660 Q420 610 860 650 T1600 630 V900 H0Z" fill="url(#sand)"/>
+  </svg>
+  <img id="heroImg" src="img/council-hero.jpg" alt="Hotel Riu Montego Bay and its bay from above">
+  <div class="in">
+    <div class="lead">
+      <h1>The Annual Council Board Meeting</h1>
+      <p class="where">Montego Bay, Jamaica · Tue, Sept 21 – Sun, Sept 26, 2027 · Hotel Riu Montego Bay, adults-only and all-inclusive · Members present: Demetrice, Kasandra and Priscilla</p>
+      <div class="figs">
+        <div class="fig1"><div class="k">Core dues per member</div><div class="v num" id="hDues">$1,411.67</div></div>
+        <div class="fig1"><div class="k">Days until we're called to order</div><div class="v num" id="hDays">–</div></div>
+        <div class="fig1"><div class="k">Confirm the trip by</div><div class="v">Dec 30</div></div>
+      </div>
+    </div>
+    <div class="side">
+      <div class="stamp">Called to order<b>Sept 21</b>2027 session</div>
+      <nav class="hmenu" aria-label="Meeting packet">
+        <p>Meeting packet</p>
+        <a href="#venue">The venue</a>
+        <a href="#room" data-room>Our room</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#motions">Motions on the floor</a>
+        <a href="#excursions">Excursion menu</a>
+        <a href="#dues">Dues</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#minutes">Minutes &amp; sources</a>
+      </nav>
+    </div>
+  </div>
+  <div class="credit" id="heroCredit">Illustration until resort photos are added</div>
+</header>
+
+<button id="fab" aria-expanded="false" aria-controls="drawer">Menu</button>
+<nav id="drawer" aria-label="Meeting packet" hidden>
+  <p>Meeting packet</p>
+  <a href="#top">Page one</a><a href="#venue">The venue</a><a href="#room" data-room>Our room</a><a href="#agenda">Agenda</a><a href="#motions">Motions on the floor</a><a href="#excursions">Excursion menu</a><a href="#dues">Dues</a><a href="#checklist">Checklist</a><a href="#minutes">Minutes &amp; sources</a>
+</nav>
+
+
+<section class="band" id="motions"><div class="wrap">
+  <h2>Motions on the floor</h2>
+  <p class="lede">Before we book anything, the Council votes. Confirm the trip by <b>Wednesday, Dec 30, 2026</b>, and put any changes you'd like on the floor.</p>
+  <div class="mgrid">
+    <article class="panel motion">
+      <span class="tag warn" id="m1Due">Due Dec 30, 2026</span>
+      <h3>Motion 1: Confirm the 2027 Council Board Meeting as planned</h3>
+      <p class="small">Montego Bay, Sept 21–26, 2027 · Hotel Riu Montego Bay, one Family Room · Southwest from Memphis · $1,411.67 each for the core trip with insurance, paid January through April.</p>
+      <div id="m1Votes" class="mvotes"></div>
+      <p class="mresult" id="m1Result"></p>
+    </article>
+    <article class="panel motion">
+      <span class="tag ok">3-day votes</span>
+      <h3>Motion 2: Recommended changes</h3>
+      <p class="small">Want a different room, flight time, date or budget? Put it on the floor. Everyone gets an email, and each of us votes Aye, Nay or Abstain within 3 days. It carries with more Ayes than Nays. Voting closes early once all three have voted.</p>
+      <label for="chText" class="small" style="display:block;margin-top:8px">The change you'd like</label>
+      <textarea id="chText" maxlength="400" placeholder="Example: move the Negril day to Wednesday"></textarea>
+      <div class="actions"><button id="chAdd">Put it on the floor</button><span class="status" id="chStatus" role="status"></span></div>
+      <div id="chList"></div>
+    </article>
+  </div>
+  <div class="panel chaironly" id="notifyDesk" style="margin-top:20px">
+    <h3>Chair's desk: links &amp; email updates</h3>
+    <p class="small">Everyone listed with an email gets an update when a motion goes on the floor, when someone votes, when a motion closes, when a ballot comes in, and about 10 minutes after you finish making changes. Only you can see this panel.</p>
+    <div id="memberDesk"></div>
+    <div class="actions"><button id="saveEmails">Save emails</button><button class="ghost" id="testEmail">Send a test email</button><span class="status" id="emailStatus" role="status"></span></div>
+  </div>
+</div></section>
+
+<section id="venue">
+  <div class="arrive" id="arrive">
+    <img class="ent" id="ent" src="img/council-entrance.jpg" alt="" aria-hidden="true">
+    <img class="lob" id="lob" src="img/council-lobby.jpg" alt="" aria-hidden="true">
+    <div class="shade" id="shade"></div>
+    <img id="car" src="img/council-car.png" alt="" aria-hidden="true">
+    <div class="flycap"><h3 id="flyT">Your car has arrived</h3><p id="flyS">Private transfer from MBJ, about 10 minutes</p></div>
+    <div class="cards" id="cards">
+      <figure class="c3 noimg"><img src="img/council-beach.jpg" alt="The resort's beach"><span>The beach</span></figure>
+      <figure class="c3 noimg"><img src="img/council-pools.jpg" alt="Pools with the swim-up bar"><span>Pools &amp; swim-up bar</span></figure>
+      <figure class="c3 noimg"><img src="img/council-fitness.jpg" alt="RiuFit outdoor fitness area"><span>RiuFit &amp; gym</span></figure>
+      <figure class="c3 noimg"><img src="img/council-hero.jpg" alt="The resort and bay from above"><span>The resort from above</span></figure>
+    </div>
+    <button class="seeroom" id="seeRoom">See our room</button>
+    <button class="ghost replay" id="replay">Replay arrival</button>
+    <span class="phcred" id="arrCred">Entrance is an illustration · Resort photos: RIU Hotels &amp; Resorts</span>
+  </div>
+  <div class="band"><div class="wrap">
+    <h2>The venue: Hotel Riu Montego Bay</h2>
+    <p class="lede">We picked it because it's adults-only and right on the beach, with a gym and food and drinks (alcohol included) covered all day. We're booked into one Family Room for three: two double beds plus a sofa bed. Check-in is at 3:00 pm and checkout is at 12:00 pm.</p>
+  <div class="two">
+    <div>
+      <h3>Food &amp; drinks: what's open 24 hours vs. set hours</h3>
+      <div class="scroll"><table class="stack" style="margin-top:10px">
+        <thead><tr><th>What</th><th>When</th></tr></thead>
+        <tbody>
+          <tr><td>Snacks</td><td><span class="tag h24">24 hours</span></td></tr>
+          <tr><td>International drinks, top brands</td><td><span class="tag h24">24 hours</span></td></tr>
+          <tr><td>In-room minibar + liquor dispenser</td><td><span class="tag h24">Restocked</span></td></tr>
+          <tr><td>Sports bar (patties, hot dogs, nachos, pastries; confirm at check-in)</td><td><span class="tag h24">24 hours</span></td></tr>
+          <tr><td>Buffet: breakfast, lunch, dinner (live cooking)</td><td><span class="tag warn">Set hours</span></td></tr>
+          <tr><td>Themed restaurants (dinner)</td><td><span class="tag warn">Set hours</span></td></tr>
+          <tr><td>4 bars, including the swim-up bar</td><td><span class="tag warn">Set hours</span></td></tr>
+          <tr><td>Jamaican beach barbecue</td><td><span class="tag warn">Scheduled</span></td></tr>
+          <tr><td>Pacha nightclub, free entry + drinks</td><td><span class="tag ok">Nightly</span></td></tr>
+          <tr><td>Room service (optional)</td><td><span class="tag bad">Not confirmed</span></td></tr>
+        </tbody></table></div>
+      <p class="small">Ask the front desk for the restaurant and bar hours at check-in, or email hotel.montegobay@riu.com before the trip.</p>
+    </div>
+    <div>
+      <h3>Why this resort works for us</h3>
+      <ul class="ticks">
+        <li>Adults-only, with a reserved beach area for guests</li>
+        <li>Right on the white-sand beach, with water sports</li>
+        <li>5 pools, including one with a swim-up bar</li>
+        <li>A gym plus daily RiuFit group classes, for the morning workout</li>
+        <li>24-hour all-inclusive, alcohol included</li>
+        <li>About 1.7 miles from the airport, so the transfer is quick</li>
+        <li>Reopened Nov 23, 2025, after Hurricane Melissa</li>
+      </ul>
+    </div>
+  </div>
+</div></div>
+</section>
+
+<section id="agenda" class="desk">
+  <div class="deskin">
+    <h2 class="vh" id="bookTitle">Meeting book</h2>
+    <div class="bookstage" id="bookstage">
+      <div class="book closed" id="book">
+        <div class="bpage pR2"><div class="pin" id="pg3R"><div class="mhead"><p class="kick">Minutes</p><h3>Sources</h3><p class="small">Every price and policy was checked Dec 2, 2026.</p></div><ul class="bsrc" id="srcList"></ul><div class="tabs2"><button class="ptab ghost" data-go="checklist">‹ Back to the checklist</button><button class="ptab" data-go="closed">Close the book</button></div></div></div>
+        <div class="leaf" data-i="2">
+          <div class="face front bpage"><div class="pin" id="pg2R"><div class="mhead"><p class="kick">At a glance</p><h3>Where we stand</h3></div><div id="checkSum"></div><div class="tabs2"><button class="ptab ghost" data-go="menu">‹ Excursion menu</button><button class="ptab" data-go="minutes">Next: Minutes ›</button></div></div></div>
+          <div class="face back bpage left"><div class="pin" id="pg3L"><div class="mhead"><p class="kick">Minutes</p><h3>Notes for the record</h3></div>
+            <ul class="bnotes">
+              <li>No checked bags. A carry-on and a personal item are free on Southwest.</li>
+              <li>Airfare: Southwest's 6:25 am departure via Orlando, back at 2:55 pm, showed $1,892 for 3 adults on Google Flights (Dec 2, 2026). The same itinerary showed $2,050 on a second check. Recheck before buying. American via Miami was $1,885, but the return has a 4.5-hour layover.</li>
+              <li>Room: $2,023 is the RIU Class member rate for 5 nights, taxes included (public rate $2,282). We still need the deposit, balance due date and payment option. Jamaica plans to raise the tourism tax from 10% to 15% on April 1, 2027, which could add about $92. Ask RIU whether our rate is locked.</li>
+              <li>Transfer: $50 total for 1–4 people, round trip. Payment terms aren't listed.</li>
+              <li>Insurance: a placeholder of about $90 per person. Comprehensive plans usually cost 4–10% of the trip. Price depends on each sister's age and home state. Priscilla buys all three policies with the flights and adds the room and transfer costs by April 30. Hurricane coverage only applies if the policy is bought before a storm is named.</li>
+              <li>September is peak hurricane season. Military discounts weren't counted because we couldn't verify they apply.</li>
+              <li>The resort entrance on The venue page is an illustration. All other resort photos are RIU's.</li>
+            </ul></div></div>
+        </div>
+        <div class="leaf" data-i="1">
+          <div class="face front bpage"><div class="pin" id="pg1R"><div id="menuR"></div><div class="tabs2"><button class="ptab ghost" data-go="agenda">‹ Agenda</button><button class="ptab" id="toVote">Vote below ↓</button><button class="ptab" data-go="checklist">Next: Checklist ›</button></div></div></div>
+          <div class="face back bpage left"><div class="pin" id="pg2L"><div class="mhead"><p class="kick">Treasurer's checklist</p><h3>Booking checklist</h3><p class="small">When the money needs to be ready, what's paid, and what's only reserved for a later charge. Priscilla handles all bookings and payments.</p></div><div id="checkList"></div><p class="status" id="statusStatus" role="status">Tap a box to mark an item paid. Changes save automatically.</p><p class="viewnote">Only Priscilla can check things off. Updates show here as she makes them.</p></div></div>
+        </div>
+        <div class="leaf" data-i="0">
+          <div class="face front bpage"><div class="pin" id="pg0R"><div id="daysR"></div><div class="tabs2"><span></span><button class="ptab" data-go="menu">Next: Excursion menu ›</button></div></div></div>
+          <div class="face back bpage left"><div class="pin" id="pg1L"><div class="mhead"><p class="kick">The Council presents</p><h3>Excursion menu</h3><p class="small">Viator starting prices per person, checked Dec 2, 2026.</p></div><div id="menuL"></div></div></div>
+        </div>
+        <div class="cover" id="cover" role="button" tabindex="0" aria-label="Open the meeting book">
+          <div class="face front leather">
+            <div class="stitch">
+              <p class="foil small1">The Council</p>
+              <div class="crest"><span>C</span></div>
+              <h3 class="foil big">Annual Board Meeting</h3>
+              <p class="foil yr">2027</p>
+              <p class="foil small2">Montego Bay, Jamaica · September 21–26</p>
+              <p class="foil small3">Demetrice · Kasandra · Priscilla</p>
+            </div>
+          </div>
+          <div class="face back bpage left"><div class="pin" id="pg0L"><div class="mhead"><p class="kick">Meeting agenda</p><h3>Six days in Montego Bay</h3><p class="small">Flight times are local. Tour times are estimates until we book. Winning excursions show in pink, and overlaps get flagged.</p></div><div id="daysL"></div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="bookctl"><button class="ghost" data-go="agenda">Agenda</button><button class="ghost" data-go="menu">Excursion menu</button><button class="ghost" data-go="checklist">Checklist</button><button class="ghost" data-go="minutes">Minutes</button><button class="ghost" data-go="closed">Close the book</button></div>
+  </div>
+</section>
+
+
+
+<section class="band" id="excursions"><div class="wrap">
+  <h2 id="vote">Excursion menu: cast your vote</h2>
+  <p class="lede">Each member ranks up to 4 excursions and picks a day for each. The chair closes voting by April 30, 2027, breaks any ties, and confirms 3 or 4 winners. Prices are Viator's advertised starting prices per person, checked Dec 2, 2026. They aren't final prices for September 2027. Anyone can skip a winning excursion and won't pay for it.</p>
+
+  <div class="panel" style="margin-top:28px">
+    <h3>Cast your ballot</h3>
+    <p class="small">Rank your picks, then press Save. Your ballot is tied to your personal link, and the Council gets an email when you turn it in.</p>
+    <div class="tabs" id="memberTabs" role="group" aria-label="Choose your name"></div>
+    <div id="ballot"></div>
+    <div class="actions">
+      <button id="saveBallot">Save my ballot</button>
+      <span class="status" id="ballotStatus" role="status"></span>
+    </div>
+    <div id="joinBox" style="margin-top:16px"></div>
+  </div>
+
+  <div class="panel" style="margin-top:20px">
+    <h3>Live tally</h3>
+    <p class="small">Scoring: 1st choice = 4 points, 2nd = 3, 3rd = 2, 4th = 1. Each excursion shows its most-picked day.</p>
+    <div id="tally"></div>
+  </div>
+
+  <div class="panel chair" style="margin-top:20px">
+    <h3>Chair's desk (Priscilla)</h3>
+    <p class="small">Confirm the winners (up to 4), pick their days, and enter the real prices once you book. These changes update the agenda and the dues plan for everyone.</p><p class="viewnote">Only Priscilla can make changes here.</p>
+    <div id="chairWinners"></div>
+    <div class="actions"><button id="saveWinners">Confirm winners</button><button class="ghost" id="useLeaders">Fill in the current top 4</button><span class="status" id="chairStatus" role="status"></span></div>
+  </div>
+</div></section>
+
+<section class="band" id="dues" style="background:var(--card)"><div class="wrap">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap"><h2>Member dues (Venmo plan)</h2><button class="ghost" id="replayWallet">Open the wallet again</button></div>
+  <p class="lede">The core trip (flights, insurance, room and airport transfer) gets paid off January through April. The flights and their insurance are due by Feb 28, and the room, transfer and the rest of the insurance by Apr 30. Excursion savings are separate: May through September, and you only pay for the excursions you're joining. Priscilla sets up the Venmo.</p>
+  <div class="who" id="dueWho" role="group" aria-label="Choose member"></div>
+  <div class="duegrid">
+    <div class="scroll"><table class="stack" id="dueTable"></table></div>
+    <aside class="next" id="nextPay"></aside>
+  </div>
+
+  <div class="panel" style="margin-top:24px">
+    <h3>Trip costs (the chair can edit)</h3>
+    <p class="small">These are quotes checked Dec 2, 2026. When the final numbers come in, update them here and every total and payment updates with them.</p><p class="viewnote">Only Priscilla can change the costs.</p>
+    <div class="costs" id="costs"></div>
+    <div style="margin-top:14px" id="budget"></div>
+    <div class="actions"><button id="saveCosts">Save costs</button><span class="status" id="costStatus" role="status"></span></div>
+  </div>
+</div></section>
+
+
+
+
+
+<footer class="band"><div class="wrap">
+  <p><b>The Council</b> · Demetrice, Kasandra &amp; Priscilla · 2027 session, Montego Bay.</p>
+  <p class="small" style="color:#bfe0dd">Prices and terms are planning quotes until booked. Resort photos © RIU Hotels &amp; Resorts.</p>
+</div></footer>
+
+<div id="walletfx" hidden>
+  <div class="wstage">
+    <div class="wallet" id="wallet">
+      <div class="wright">
+        <div class="lining"></div>
+        <div class="mcard m1"><span class="chip"></span><b>Demetrice</b><small>Council member</small></div>
+        <div class="mcard m2"><span class="chip"></span><b>Kasandra</b><small>Council member</small></div>
+        <div class="mcard m3"><span class="chip"></span><b>Priscilla</b><small>Chair</small></div>
+        <div class="wpock p1"></div><div class="wpock p2"></div><div class="wpock p3"></div>
+      </div>
+      <div class="wflap" id="wflap">
+        <div class="face front leather wcover"><div class="wstitch"><div class="crest"><span>C</span></div><p class="foil small1">The Council</p><p class="foil small2">Treasury · 2027</p></div><span class="snap"></span></div>
+        <div class="face back winl"><div class="bill"><span>Council dues</span><b id="wAmt">$1,411.67</b><small>per member · core trip</small></div></div>
+      </div>
+    </div>
+    <p class="wcap" id="wcap">Opening the Council treasury…</p>
+    <button class="ghost skip" id="skipWallet">Skip</button>
+  </div>
+</div>
+
+<div id="hall" role="dialog" aria-modal="true" aria-label="Our Family Room" hidden>
+  <div class="hview" id="hview"><div class="corr" id="corr"></div><div class="hphoto" id="hphoto"><div class="hscene" id="hscene"><img src="img/council-hall.jpg" alt=""><div id="plqs"></div><div class="edoor" id="edoor"><div class="room"></div><div class="leaf"><span class="plq" style="width:6.2em;height:1.5em;font-size:.42em">The Council</span></div></div></div></div><div class="hvig"></div></div>
+  <p class="hcap" id="hcap">Heading down the hall to our Family Room…</p>
+  <div class="roomview" id="roomview">
+    <div class="rv-in">
+      <div class="rv-main"><img id="rvImg" alt="Family Room at Hotel Riu Montego Bay"><div class="rv-empty" id="rvEmpty">Room photos coming soon</div><button class="rv-nav prev" id="rvPrev" aria-label="Previous photo">‹</button><button class="rv-nav next" id="rvNext" aria-label="Next photo">›</button></div>
+      <div class="rv-thumbs" id="rvThumbs"></div>
+      <div class="rv-info">
+        <div>
+          <h2>Our Family Room</h2>
+          <p class="small">Photos: RIU Hotels &amp; Resorts. The exact room and view are assigned at check-in.</p>
+          <div class="actions"><button id="walkAgain" class="ghost">Walk the hall again</button><button id="closeHall">Back to the resort</button></div>
+        </div>
+        <ul class="ticks">
+          <li>Sleeps 3 adults: two double beds plus a sofa bed</li>
+          <li>Minibar and liquor dispenser, restocked</li>
+          <li>Bathroom with two sinks and a walk-in shower</li>
+          <li>In-room safe and Wi-Fi</li>
+          <li>Check-in 3:00 pm · checkout 12:00 pm</li>
+          <li>$2,023 for 5 nights at the RIU Class rate, taxes included</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <button class="ghost hclose" id="hallX" aria-label="Close">✕</button>
+</div>
+
+<script>
+{
+const MEMBERS=[{id:'demetrice',name:'Demetrice'},{id:'kasandra',name:'Kasandra'},{id:'priscilla',name:'Priscilla'}];
+const DAY=[{k:'tue',n:'Tue',d:'Sept 21'},{k:'wed',n:'Wed',d:'Sept 22'},{k:'thu',n:'Thu',d:'Sept 23'},{k:'fri',n:'Fri',d:'Sept 24'},{k:'sat',n:'Sat',d:'Sept 25'},{k:'sun',n:'Sun',d:'Sept 26'}];
+const DN=Object.fromEntries(DAY.map(d=>[d.k,d.n+', '+d.d]));
+const EX=[
+ {id:'lagoon',name:'Luminous Lagoon night boat tour',from:75,url:'https://www.viator.com/tours/Montego-Bay/Luminous-Lagoon-Tour-from-Montego-Bay/d432-353275P9',dur:'About 2 hrs listed. Lagoon trips from MoBay usually run about 3 hrs, after dark (around 6:30 pm).',win:{wed:[17.5,21],thu:[17.5,21],fri:[17.5,21],sat:[17.5,21]},def:'fri',inc:'All fees and taxes, private transport, a guide and lagoon admission',pick:'From the hotel lobby. Meet the driver 10 min early.',terms:'Free cancellation up to 24 hrs before. You can reserve now and pay later.',ver:['Exact September 2027 pickup times','The glow is dimmer under a full moon or in rain','Tips aren\'t mentioned']},
+ {id:'dunns',name:'Dunn\'s River Falls + Blue Hole',from:135,url:'https://www.viator.com/tours/Jamaica/Dunns-River-Falls-BlueHole-and-Lunch-at-Scothies-from-Montego-Bay/d34-332589P23',dur:'About 8 hrs (Ocho Rios is about 1.5–2 hrs each way)',win:{wed:[7.5,16],thu:[7.5,16],fri:[7.5,16],sat:[7.5,16]},def:'sat',inc:'Round-trip hotel transport, an AC vehicle, safety gear, and the listed fees and taxes',pick:'From the hotel lobby. Be there 5 min early.',terms:'Free cancellation up to 24 hrs before',ver:['The falls entry fee isn\'t named in "fees". Confirm it\'s included.','Lunch at the jerk spot is extra','Water shoes are required','Shared group of up to 99 people']},
+ {id:'bamboo',name:'Bamboo rafting + Hip Strip',from:55,url:'https://www.viator.com/tours/Montego-Bay/Bamboo-rafting-and-Margaritaville-hip-strip-private-tour/d432-455433P1',dur:'1–4 hrs',win:{wed:[8.5,13],thu:[8.5,13],fri:[8.5,13]},def:'wed',inc:'The bamboo raft ride, a limestone foot massage, a private AC vehicle, water, Wi-Fi, and fees and taxes',pick:'From the hotel lobby',terms:'Free cancellation up to 24 hrs before',ver:['Margaritaville admission isn\'t included','Optional lunch is about $10–30','One reviewer paid an extra $60 for a longer massage']},
+ {id:'negril',name:'Negril Seven Mile Beach + Rick\'s Café',from:95,fromNote:'Shown as £74.12 on Viator UK. Confirm the USD price at checkout.',url:'https://www.viator.com/en-GB/tours/Montego-Bay/Negril-Day-Trip-to-Seven-Mile-Beach-from-Montego-Bay/d432-11943P1',dur:'About 7 hrs; reviewers say up to 10',win:{wed:[10.5,18.5],thu:[10.5,18.5]},def:'thu',inc:'Hotel pickup and drop-off, an AC van, a guide, and admission to Seven Mile Beach and Rick\'s Café',pick:'From most Montego Bay hotels',terms:'Free cancellation up to 24 hrs before',ver:['The tour needs at least 4 travelers, and we\'re 3','Food, drinks, water sports and tips are extra']},
+ {id:'catamaran',name:'Catamaran snorkel, open bar + DJ',from:125,fromNote:'The listing showed no price on Dec 2. $125 is the earlier starting price.',url:'https://www.viator.com/tours/Montego-Bay/Adults-Only-afternoon-Catamaran-Snorkeling-Tour-in-Montego-Bay/d432-45382P71',dur:'About 3 hrs. Sails at 3:00 pm.',win:{wed:[14.25,18.75],thu:[14.25,18.75],fri:[14.25,18.75]},def:'fri',inc:'Snorkel gear, Red Stripe, Appleton rum, vodka, rum punch, water, sodas and light snacks',pick:'Included from Montego Bay hotels',terms:'Non-refundable, and no changes allowed',nonref:true,ver:['Confirm the price at checkout','Only the web address says "adults-only"','Tips are extra']},
+ {id:'rosehall',name:'Rose Hall Great House night tour',from:90,url:'https://www.viator.com/tours/Montego-Bay/Rose-Hall-Great-House-night-tour/d432-205323P18',dur:'2–3 hrs, about 1 hr inside the house',win:{wed:[18.5,21.5],thu:[18.5,21.5],fri:[18.5,21.5]},def:'wed',inc:'Private round-trip transport, Rose Hall admission, and fees and taxes',pick:'Hotel pickup. Type in the hotel name when booking.',terms:'Free cancellation up to 24 hrs before',ver:['The start time isn\'t listed','A reviewer mentioned a photo fee of about $12','Tips are extra']}
+];
+const EXM=Object.fromEntries(EX.map(e=>[e.id,e]));
+const SOURCES=[
+ ['Hotel Riu Montego Bay (official)','https://www.riu.com/en/hotel/jamaica/montego-bay/hotel-riu-montego-bay'],
+ ['Kayak flight search, 3 adults','https://www.kayak.com/flights/MEM-MBJ/2027-09-21/2027-09-26/3adults?sort=price_a'],
+ ['Southwest bag policy (no checked bags planned)','https://www.southwest.com/bagpolicy/'],
+ ['Sun Vibes private airport transfer','https://sunvibestours.com/tours/riu-montego-bay-montego-private-airport-transfer/'],
+ ['RIU reopening after Hurricane Melissa','https://www.riu.com/en/news/riu-plans-to-reopen-all-its-hotels-in-jamaica-before-the-end-of-the-year'],
+ ['Jamaica tourism tax change (Jamaica Gleaner)','https://jamaica-gleaner.com/article/news/20260430/airbnb-and-short-term-rentals-face-gct-april-2027'],
+ ['Travel insurance cost ranges (Squaremouth)','https://www.squaremouth.com/travel-advice/how-much-should-you-pay-for-travel-insurance']
+].concat(EX.map(e=>[e.name+' (Viator)',e.url]));
+
+const DEF_PLAN={costs:{air:1892,room:2023,transfer:50,ins:{demetrice:90,kasandra:90,priscilla:90}},monthly:{jan:350,feb:350,mar:355},winners:[],prices:{},status:{},paid:{},finishBy:'sep',v:2};
+let plan=JSON.parse(JSON.stringify(DEF_PLAN));
+let ballots={};
+let me='priscilla';let dueWho='demetrice';
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=c=>(c<0?'−':'')+'$'+(Math.abs(c)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const cents=x=>Math.round((Number(x)||0)*100);
+const hm=h=>{const H=Math.floor(h),M=Math.round((h-H)*60);const ap=H>=12?'pm':'am';const h12=((H+11)%12)+1;return h12+':'+String(M).padStart(2,'0')+' '+ap};
+const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* ---------- server (personal links) ---------- */
+const API='https://dqhnezbbskimecribfib.supabase.co/functions/v1/council';
+let TOKEN=null,IS_CHAIR=false,ONLINE=false,MEMBERS_SRV=[];
+(function(){try{const u=new URL(location.href);const t=u.searchParams.get('t');if(t&&/^[a-f0-9]{20,64}$/.test(t)){ls.set('council-token',t);u.searchParams.delete('t');history.replaceState(null,'',u.pathname+u.search+u.hash)}}catch(e){}
+  const t=ls.get('council-token');if(typeof t==='string'&&/^[a-f0-9]{20,64}$/.test(t))TOKEN=t})();
+async function api(action,extra){
+  if(!TOKEN)throw new Error('Open your personal link to do that.');
+  const r=await fetch(API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(Object.assign({t:TOKEN,action},extra||{}))});
+  let j=null;try{j=await r.json()}catch(e){}
+  if(!r.ok)throw new Error((j&&j.error)||'Could not reach the Council server.');
+  return j;
+}
+
+/* ---------- sanitize ---------- */
+function cleanBallot(b){
+  const out={picks:[],joins:{},updated:0};
+  if(!b||typeof b!=='object')return out;
+  const seen=new Set();
+  (Array.isArray(b.picks)?b.picks:[]).slice(0,4).forEach(p=>{
+    if(p&&EXM[p.id]&&!seen.has(p.id)){seen.add(p.id);const day=EXM[p.id].win[p.day]?p.day:EXM[p.id].def;out.picks.push({id:p.id,day})}
+  });
+  if(b.joins&&typeof b.joins==='object')for(const k in b.joins)if(EXM[k])out.joins[k]=!!b.joins[k];
+  out.updated=Number(b.updated)||0;return out;
+}
+function cleanPlan(p){
+  const o=JSON.parse(JSON.stringify(DEF_PLAN));if(!p||typeof p!=='object')return o;
+  const c=p.costs||{};['air','room','transfer'].forEach(k=>{if(isFinite(c[k]))o.costs[k]=Math.max(0,Number(c[k]))});
+  MEMBERS.forEach(m=>{if(c.ins&&isFinite(c.ins[m.id]))o.costs.ins[m.id]=Math.max(0,Number(c.ins[m.id]))});
+  const mo=(p.v===2&&p.monthly)||{};['jan','feb','mar'].forEach(k=>{if(isFinite(mo[k]))o.monthly[k]=Math.max(0,Number(mo[k]))});
+  if(Array.isArray(p.winners)){const s=new Set();o.winners=p.winners.filter(w=>w&&EXM[w.id]&&!s.has(w.id)&&s.add(w.id)).slice(0,4).map(w=>({id:w.id,day:EXM[w.id].win[w.day]?w.day:EXM[w.id].def}))}
+  if(p.prices&&typeof p.prices==='object')for(const k in p.prices)if(EXM[k]&&isFinite(p.prices[k])&&Number(p.prices[k])>0)o.prices[k]=Number(p.prices[k]);
+  if(p.paid&&typeof p.paid==='object')for(const k in p.paid)if(['air','ins','room','transfer','exc'].includes(k)&&isFinite(p.paid[k])&&Number(p.paid[k])>0)o.paid[k]=Number(p.paid[k]);
+  if(p.status&&typeof p.status==='object')for(const k in p.status)if(['todo','reserved','paid'].includes(p.status[k]))o.status[k]=p.status[k];
+  if(p.v===2&&p.finishBy==='aug')o.finishBy='aug';
+  return o;
+}
+const price=id=>plan.prices[id]||EXM[id].from;
+
+/* ---------- tally ---------- */
+function tally(){
+  const rows=EX.map(e=>({id:e.id,pts:0,votes:0,days:{}}));const R=Object.fromEntries(rows.map(r=>[r.id,r]));
+  MEMBERS.forEach(m=>{const b=ballots[m.id];if(!b)return;b.picks.forEach((p,i)=>{const r=R[p.id];r.pts+=4-i;r.votes++;r.days[p.day]=(r.days[p.day]||0)+1})});
+  rows.forEach(r=>{let best=EXM[r.id].def,bn=0;for(const d in r.days)if(r.days[d]>bn){bn=r.days[d];best=d}r.topDay=best});
+  rows.sort((a,b)=>b.pts-a.pts||b.votes-a.votes);
+  return rows;
+}
+function leaders(){return tally().filter(r=>r.pts>0).slice(0,4).map(r=>({id:r.id,day:r.topDay}))}
+function activeWinners(){return plan.winners.length?{list:plan.winners,confirmed:true}:{list:leaders(),confirmed:false}}
+function joins(mid,id){const b=ballots[mid];return !(b&&b.joins&&b.joins[id]===false)}
+
+/* ---------- overlaps ---------- */
+function overlaps(list){
+  const flags=[];
+  for(let i=0;i<list.length;i++)for(let j=i+1;j<list.length;j++){
+    const a=list[i],b=list[j];if(a.day!==b.day)continue;
+    const A=EXM[a.id].win[a.day],B=EXM[b.id].win[b.day];
+    if(A[0]<B[1]+.5&&B[0]<A[1]+.5)flags.push(a.day+'|'+EXM[a.id].name+' and '+EXM[b.id].name+' overlap or leave under 30 min between them on '+DN[a.day]+'. Move one of them to another day.');
+  }
+  return flags;
+}
+
+/* ---------- agenda ---------- */
+const BASE={
+ tue:[[3.5,'Leave home for MEM. No checked bags, so straight to security.'],[6.42,'Southwest departs Memphis (MEM) for Orlando, 1 hr 10 min connection'],[11.58,'Land in Montego Bay (MBJ). Private transfer, about 10 min to the resort.'],[12.5,'Drop the bags, wristbands on, lunch at the buffet'],[15,'Check in to the Family Room (3:00 pm)'],[16,'First beach session: reserved beach area or the swim-up bar'],[19.5,'Opening dinner + evening show'],[22,'Pacha nightclub (optional)']],
+ wed:[],thu:[],fri:[],sat:[],
+ sun:[[7,'Last sunrise workout or beach walk'],[8.5,'Breakfast buffet, then pack'],[11.5,'Check out (by 12:00 pm). Transfer to MBJ.'],[14.92,'Southwest departs MBJ via Orlando (2 hr connection)'],[21.25,'Land in Memphis. The meeting is adjourned.']]
+};
+function renderAgenda(){
+  const W=activeWinners();const flags=overlaps(W.list);
+  const dayHtml=DAY.map(d=>{
+    let items=BASE[d.k].map(x=>({t:x[0],h:esc(x[1]),c:''}));
+    if(['wed','thu','fri','sat'].includes(d.k)){
+      const ex=W.list.filter(w=>w.day===d.k).map(w=>{const e=EXM[w.id],tw=e.win[w.day];return{t:tw[0],end:tw[1],h:'<b>'+esc(e.name)+'</b> · pickup about '+hm(tw[0])+', back about '+hm(tw[1])+(W.confirmed?'':' <span class="tag warn">Leading vote</span>'),c:'ex'}});
+      const busy=(a,b)=>ex.some(x=>a<x.end&&x.t<b);
+      items.push({t:7,h:'Gym or RiuFit class, then breakfast',c:''});
+      if(!busy(9.5,12.5))items.push({t:10,h:'Unstructured resort time: beach, pool, nap',c:'free'});
+      if(!busy(12.5,14))items.push({t:13,h:'Lunch, buffet or beach grill',c:''});
+      if(!busy(14,17.5))items.push({t:15,h:'Pool, spa or free time',c:'free'});
+      if(!busy(19,21))items.push({t:19.5,h:'Dinner, at a themed restaurant or the buffet',c:''});
+      else items.push({t:Math.max(...ex.map(x=>x.end))+.25,h:'Late bite: 24-hour snacks and drinks',c:''});
+      if(d.k==='sat')items.push({t:21.5,h:'Early night. The flight is tomorrow at 2:55 pm.',c:'free'});
+      items=items.concat(ex);
+    }
+    items.sort((a,b)=>a.t-b.t);
+    const fl=flags.filter(f=>f.startsWith(d.k+'|')).map(f=>'<div class="flag">⚠ '+esc(f.split('|')[1])+'</div>').join('');
+    const label={tue:'Travel day',wed:'Excursion day',thu:'Excursion day',fri:'Excursion day',sat:'Excursion day',sun:'Travel day'}[d.k];
+    return '<div class="bday"><h4>'+d.n+', '+d.d+'<small>'+label+'</small></h4>'+items.map(i=>'<div class="bit '+i.c+'"><span class="t">'+hm(i.t)+'</span><span>'+i.h+'</span></div>').join('')+fl.replace(/class="flag"/g,'class="bflag"')+'</div>';
+  });
+  $('#daysL').innerHTML=dayHtml.slice(0,3).join('');$('#daysR').innerHTML=dayHtml.slice(3).join('');
+  renderMenu();
+}
+
+/* ---------- meeting book: agenda, excursion menu, checklist, minutes ---------- */
+const book=$('#book'),cover=$('#cover'),leaves=[...document.querySelectorAll('.leaf')].sort((a,b)=>a.dataset.i-b.dataset.i);
+const SPREAD={agenda:0,menu:1,checklist:2,minutes:3};
+let spread=-1,narrowBook=false,bookTimers=[];
+function sizeBook(){const vw=innerWidth,vh=innerHeight;const was=narrowBook;narrowBook=vw<760;
+  const P=narrowBook?Math.min(vw-24,560):Math.min(600,(vw-48)/2);const H=Math.max(460,Math.min(P*1.38,vh-150));
+  document.documentElement.style.setProperty('--P',P+'px');document.documentElement.style.setProperty('--H',H+'px');book.classList.toggle('narrow',narrowBook);
+  if(was!==narrowBook||!sizeBook.done){sizeBook.done=true;mergePages()}}
+function mergePages(){for(let i=0;i<4;i++){const L=$('#pg'+i+'L'),R=$('#pg'+i+'R');let m=R.querySelector(':scope>.lmerge');
+  if(narrowBook){if(!m){m=document.createElement('div');m.className='lmerge';R.prepend(m)}while(L.firstChild)m.appendChild(L.firstChild)}
+  else if(m){while(m.firstChild)L.appendChild(m.firstChild);m.remove()}}}
+function leafZ(){leaves.forEach((l,i)=>{l.style.zIndex=l.classList.contains('flipped')?String(30+i):String(20-i)})}
+function clearBook(){bookTimers.forEach(clearTimeout);bookTimers=[]}
+function goSpread(t,fast){clearBook();const gap=fast||RM?0:420;let delay=0;
+  if(t<0){ // close: unflip everything then close cover
+    leaves.slice().reverse().forEach(l=>{if(l.classList.contains('flipped')){bookTimers.push(setTimeout(()=>{l.style.zIndex='45';l.classList.remove('flipped');bookTimers.push(setTimeout(leafZ,1150))},delay));delay+=gap}});
+    bookTimers.push(setTimeout(()=>{cover.style.zIndex='50';cover.classList.remove('open');book.classList.add('closed');book.classList.remove('isopen')},delay+(gap?300:0)));
+    spread=-1;cover.setAttribute('aria-label','Open the meeting book');return}
+  if(!cover.classList.contains('open')){cover.style.zIndex='50';cover.classList.add('open');book.classList.remove('closed');book.classList.add('isopen');bookTimers.push(setTimeout(()=>{cover.style.zIndex='1'},RM||fast?0:1150));delay+=gap?700:0}
+  if(t>Math.max(spread,0)||spread<0){for(let i=0;i<t;i++){const l=leaves[i];if(!l.classList.contains('flipped')){bookTimers.push(setTimeout(()=>{l.classList.add('flipped');leafZ()},delay));delay+=gap}}}
+  else{for(let i=leaves.length-1;i>=t;i--){const l=leaves[i];if(l.classList.contains('flipped')){bookTimers.push(setTimeout(()=>{l.style.zIndex='45';l.classList.remove('flipped');bookTimers.push(setTimeout(leafZ,1150))},delay));delay+=gap}}}
+  spread=t;cover.setAttribute('aria-label','Meeting book cover');
+}
+let curPage='';
+cover.addEventListener('click',()=>{if(spread<0)goSpread(0)});
+cover.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&spread<0){e.preventDefault();goSpread(0)}});
+const GOHASH={agenda:'agenda',menu:'excursions',checklist:'checklist',minutes:'minutes'};
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.go;if(g==='closed'){goSpread(-1);return}const h=GOHASH[g];if(location.hash!=='#'+h)location.hash=h;else goSpread(SPREAD[g]);$('#bookstage').scrollIntoView({block:'center'})}));
+function resetBook(){clearBook();[cover,...leaves].forEach(el=>el.style.transition='none');leaves.forEach(l=>l.classList.remove('flipped'));cover.classList.remove('open');book.classList.add('closed');book.classList.remove('isopen');cover.style.zIndex='50';leafZ();void book.offsetWidth;[cover,...leaves].forEach(el=>el.style.transition='');spread=-1}
+function playBook(t){sizeBook();resetBook();if(RM){goSpread(t,true);return}bookTimers.push(setTimeout(()=>goSpread(t),600))}
+addEventListener('resize',()=>sizeBook());
+function renderMenu(){
+  const item=e=>'<div class="mitem"><div class="row1"><span class="nm">'+esc(e.name)+'</span><span class="dots"></span><span class="pr num">'+(plan.prices[e.id]?money(cents(plan.prices[e.id])):'from '+money(cents(e.from)))+'</span></div>'+
+    '<p class="meta">'+esc(e.dur)+' · '+Object.keys(e.win).map(k=>DN[k].split(',')[0]).join(', ')+'</p><p>'+esc(e.inc)+'.</p>'+
+    '<p class="note">'+(e.nonref?'Non-refundable. ':'')+esc(e.ver[0])+(e.fromNote&&!plan.prices[e.id]?'. '+esc(e.fromNote):'')+' · <a href="'+e.url+'" target="_blank" rel="noopener">Viator</a></p></div>';
+  $('#menuL').innerHTML=EX.slice(0,3).map(item).join('');$('#menuR').innerHTML=EX.slice(3).map(item).join('');
+}
+function renderCards(){renderMenu()}
+sizeBook();leafZ();$('#toVote').addEventListener('click',()=>{if(location.hash!=='#excursions')location.hash='excursions';setTimeout(()=>document.getElementById('excursions').scrollIntoView({behavior:'smooth'}),250)});
+
+/* ---------- ballot ---------- */
+let draft=null;
+function renderTabs(){
+  $('#memberTabs').hidden=true;
+}
+function loadDraft(){draft=cleanBallot(ballots[me]||ls.get('council-draft-'+me)||{});}
+function renderBallot(){
+  const rows=[0,1,2,3].map(i=>{const p=draft.picks[i]||{};const used=draft.picks.filter((x,j)=>j!==i).map(x=>x.id);
+    const opts='<option value="">No pick</option>'+EX.filter(e=>!used.includes(e.id)).map(e=>'<option value="'+e.id+'"'+(p.id===e.id?' selected':'')+'>'+esc(e.name)+'</option>').join('');
+    const days=p.id?Object.keys(EXM[p.id].win).map(k=>'<option value="'+k+'"'+(p.day===k?' selected':'')+'>'+DN[k]+'</option>').join(''):'<option>Pick an excursion first</option>';
+    return '<div class="rank"><span class="n">'+(i+1)+'</span><select id="pick'+i+'" data-i="'+i+'" class="p" aria-label="Choice '+(i+1)+'">'+opts+'</select><select id="day'+i+'" data-i="'+i+'" class="d" aria-label="Day for choice '+(i+1)+'"'+(p.id?'':' disabled')+'>'+days+'</select></div>'}).join('');
+  $('#ballot').innerHTML='<p style="margin:0 0 4px"><b>'+esc(MEMBERS.find(m=>m.id===me).name)+'\'s ballot</b>'+(ballots[me]&&ballots[me].updated?' <span class="small">· last saved '+new Date(ballots[me].updated).toLocaleString()+'</span>':'')+'</p>'+rows;
+  renderJoin();
+}
+function renderJoin(){
+  const W=activeWinners();
+  if(!W.confirmed){$('#joinBox').innerHTML='<p class="small">Once the chair confirms the winners, you can mark which ones you\'re joining here.</p>';return}
+  $('#joinBox').innerHTML='<h3 style="font-size:19px">Am I going?</h3><p class="small">Uncheck any excursion you\'re skipping. Your dues only include the ones you join.</p>'+W.list.map(w=>'<label style="display:flex;gap:10px;align-items:center;min-height:44px"><input type="checkbox" id="join-'+w.id+'" data-j="'+w.id+'"'+(draft.joins[w.id]===false?'':' checked')+' style="width:22px;height:22px;min-height:0"> '+esc(EXM[w.id].name)+' · '+DN[w.day]+' · '+money(cents(price(w.id)))+'</label>').join('');
+}
+$('#memberTabs').addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(!b)return;me=b.dataset.m;ls.set('council-me',me);renderTabs();loadDraft();renderBallot();$('#ballotStatus').textContent=''});
+$('#ballot').addEventListener('change',e=>{
+  const t=e.target,i=+t.dataset.i;
+  if(t.classList.contains('p')){if(!t.value){draft.picks.splice(i,1)}else{draft.picks[i]={id:t.value,day:EXM[t.value].def}}draft.picks=draft.picks.filter(Boolean)}
+  else if(t.classList.contains('d')&&draft.picks[i]){draft.picks[i].day=t.value}
+  ls.set('council-draft-'+me,draft);renderBallot();$('#ballotStatus').textContent='Not saved yet';
+});
+$('#joinBox').addEventListener('change',e=>{const t=e.target;if(!t.dataset.j)return;draft.joins[t.dataset.j]=t.checked;ls.set('council-draft-'+me,draft);$('#ballotStatus').textContent='Not saved yet. Press Save my ballot.'});
+async function saveBallot(mid,b){
+  b.updated=Date.now();ballots[mid]=cleanBallot(b);ls.set('council-ballots',ballots);
+  try{const j=await api('ballot',{data:ballots[mid]});applySnap(j);return 'Saved and shared with the Council'}catch(err){return err.message}
+}
+$('#saveBallot').addEventListener('click',async()=>{$('#ballotStatus').textContent='Saving…';$('#ballotStatus').textContent=await saveBallot(me,JSON.parse(JSON.stringify(draft)));renderAll()});
+
+
+/* ---------- tally + chair ---------- */
+function renderTally(){
+  const T=tally();const max=Math.max(1,...T.map(r=>r.pts));const n=MEMBERS.filter(m=>ballots[m.id]&&ballots[m.id].picks.length).length;
+  const ties=new Set();T.forEach((r,i)=>{if(r.pts>0&&T.some((s,j)=>j!==i&&s.pts===r.pts))ties.add(r.id)});
+  $('#tally').innerHTML='<p class="small">'+n+' of 3 ballots in: '+MEMBERS.map(m=>esc(m.name)+(ballots[m.id]&&ballots[m.id].picks.length?' ✓':' (waiting)')).join(' · ')+'</p>'+
+   T.map(r=>'<div class="barrow"><div><b>'+esc(EXM[r.id].name)+'</b><div class="small">'+(r.votes?r.votes+' vote'+(r.votes>1?'s':'')+' · top day '+DN[r.topDay].split(',')[0]:'No votes yet')+(ties.has(r.id)?' · <span class="tie">Tie: chair decides</span>':'')+'</div></div><div class="bw"><div class="bar" style="width:'+(r.pts/max*100)+'%"></div></div><div class="num" style="text-align:right;font-weight:800">'+r.pts+' pts</div></div>').join('');
+}
+let chairDraft=null;
+function renderChair(){
+  if(!chairDraft)chairDraft=plan.winners.length?JSON.parse(JSON.stringify(plan.winners)):[];
+  const chosen=Object.fromEntries(chairDraft.map(w=>[w.id,w.day]));
+  $('#chairWinners').innerHTML='<div class="scroll"><table class="stack"><thead><tr><th>Winner?</th><th>Excursion</th><th>Day</th><th class="r">Confirmed price pp</th></tr></thead><tbody>'+
+   EX.map(e=>'<tr><td data-l="Winner?"><input type="checkbox" id="w-'+e.id+'" data-w="'+e.id+'"'+(chosen[e.id]?' checked':'')+' style="width:22px;height:22px;min-height:0" aria-label="Winner: '+esc(e.name)+'"></td><td data-l="Excursion">'+esc(e.name)+'</td><td data-l="Day"><select id="wd-'+e.id+'" data-wd="'+e.id+'" aria-label="Day for '+esc(e.name)+'">'+Object.keys(e.win).map(k=>'<option value="'+k+'"'+((chosen[e.id]||e.def)===k?' selected':'')+'>'+DN[k]+'</option>').join('')+'</select></td><td data-l="Price pp" class="r"><input type="number" min="0" step="0.01" inputmode="decimal" id="wp-'+e.id+'" data-wp="'+e.id+'" value="'+(plan.prices[e.id]||'')+'" placeholder="'+e.from+'" style="width:110px" aria-label="Confirmed price for '+esc(e.name)+'"></td></tr>').join('')+'</tbody></table></div>'+
+   (overlaps(chairDraft).length?overlaps(chairDraft).map(f=>'<div class="flag">⚠ '+esc(f.split('|')[1])+'</div>').join(''):'')+
+   '<p class="small">'+chairDraft.length+' of 4 picked. Uncheck all of them to reopen voting.</p>';
+}
+$('#chairWinners').addEventListener('change',e=>{
+  const t=e.target;
+  if(t.dataset.w){const id=t.dataset.w;if(t.checked){if(chairDraft.length>=4){t.checked=false;$('#chairStatus').textContent='4 winners max';return}chairDraft.push({id,day:$('#wd-'+id).value})}else chairDraft=chairDraft.filter(w=>w.id!==id);renderChair()}
+  if(t.dataset.wd){const w=chairDraft.find(x=>x.id===t.dataset.wd);if(w){w.day=t.value;renderChair()}}
+});
+$('#useLeaders').addEventListener('click',()=>{chairDraft=leaders();renderChair();$('#chairStatus').textContent='Filled in the current top 4. Press Confirm to save.'});
+let planSeq=0;
+async function savePlan(statusEl,msg,note){
+  plan=cleanPlan(plan);ls.set('council-plan',plan);renderAll();
+  if(!IS_CHAIR){statusEl.textContent='Only Priscilla can change the plan.';return}
+  const seq=++planSeq;statusEl.textContent='Saving…';
+  try{await api('plan',{data:plan,note:note||msg});if(seq===planSeq)statusEl.textContent=msg+' The Council gets an email update about 10 minutes after you stop making changes.'}
+  catch(err){statusEl.textContent='Not saved: '+err.message}
+}
+$('#saveWinners').addEventListener('click',()=>{
+  plan.winners=chairDraft.slice(0,4);
+  EX.forEach(e=>{const v=parseFloat($('#wp-'+e.id).value);if(v>0)plan.prices[e.id]=v;else delete plan.prices[e.id]});
+  savePlan($('#chairStatus'),'Winners and prices saved.',plan.winners.length?'Confirmed the excursion winners: '+plan.winners.map(w=>EXM[w.id].name+' ('+DN[w.day].split(',')[0]+')').join(', '):'Reopened excursion voting');
+});
+
+/* ---------- dues ---------- */
+function split(totalC){const base=Math.floor(totalC/3),rem=totalC-base*3;return MEMBERS.map((m,i)=>base+(i<rem?1:0))}
+function schedule(){
+  const c=plan.costs,air=cents(c.air),room=cents(c.room),tr=cents(c.transfer);
+  const ins=MEMBERS.map(m=>cents(c.ins[m.id])),insTot=ins.reduce((a,b)=>a+b,0);
+  const insA=(air+room+tr)?Math.round(insTot*air/(air+room+tr)):0,insB=insTot-insA;
+  const shares=split(air+room+tr).map((v,i)=>v+ins[i]);
+  const mo=['jan','feb','mar'].map(k=>cents(plan.monthly[k]));
+  const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep'];
+  const W=activeWinners();
+  const excM=plan.finishBy==='aug'?[4,5,6,7]:[4,5,6,7,8];
+  const per={};
+  MEMBERS.forEach((m,i)=>{
+    const core=[mo[0],mo[1],mo[2],Math.max(0,shares[i]-mo[0]-mo[1]-mo[2]),0,0,0,0,0];
+    const exTot=W.list.filter(w=>joins(m.id,w.id)).reduce((s,w)=>s+cents(price(w.id)),0);
+    const ex=Array(9).fill(0);const b=Math.floor(exTot/excM.length);excM.forEach((mi,k)=>ex[mi]=b+(k===excM.length-1?exTot-b*excM.length:0));
+    per[m.id]={core,ex,share:shares[i],exTot,ins:cents(c.ins[m.id]),over:mo[0]+mo[1]+mo[2]-shares[i]};
+  });
+  const bills={1:[['Airfare',air],['Insurance (flight part)',insA]],3:[['Riu room',room],['Airport transfer',tr],['Insurance (room + transfer part)',insB]]};
+  const exAll=MEMBERS.reduce((s,m)=>s+per[m.id].exTot,0);const exPayM=excM[excM.length-1];
+  bills[exPayM]=(bills[exPayM]||[]).concat([['Excursions',exAll]]);
+  let bal=0;const rows=months.map((mn,mi)=>{const inn=MEMBERS.reduce((s,m)=>s+per[m.id].core[mi]+per[m.id].ex[mi],0);bal+=inn;const out=(bills[mi]||[]).filter(b=>b[1]>0);const before=bal;out.forEach(b=>bal-=b[1]);return{mn,mi,inn,out,before,bal}});
+  return{per,rows,shares,months,W,insA,insB};
+}
+const FOR=['Saving toward the flights + insurance','Flights + insurance for the flights (buy by Feb 28)','Saving toward the room + transfer','Room, transfer + the rest of the insurance (by Apr 30). Last core payment.','Excursion savings','Excursion savings','Excursion savings','Excursion savings','Excursion savings, last one (by Sept 10)'];
+function renderDues(){
+  const S=schedule();const p=S.per[dueWho];
+  $('#dueWho').innerHTML=MEMBERS.map(m=>'<button type="button" class="'+(m.id===dueWho?'':'ghost')+'" data-dw="'+m.id+'">'+m.name+'</button>').join('');
+  const now=new Date();const curMi=now.getFullYear()<2027?-1:(now.getFullYear()>2027?99:now.getMonth());
+  $('#dueTable').innerHTML='<thead><tr><th>Month (2027)</th><th class="r">Core</th><th class="r">Excursions</th><th class="r">'+esc(MEMBERS.find(m=>m.id===dueWho).name)+' sends</th><th>What it\'s for</th><th class="r">Group fund after bills</th></tr></thead><tbody>'+
+   S.rows.map(r=>{const send=p.core[r.mi]+p.ex[r.mi];const paid=r.out.map(b=>b[0]+' '+money(b[1])).join(', ');
+    let why=(plan.finishBy==='aug'&&r.mi===8)?'Sept 10 final reconciliation':(plan.finishBy==='aug'&&r.mi===7)?'Excursion savings, last one (by Aug 31)':FOR[r.mi];if(paid)why+=' · Pays: '+paid;if(r.mi===3&&p.over>0)why='Core is already covered. '+why;
+    return '<tr class="'+(r.mi===curMi?'now':'')+'"><td data-l="Month">'+r.mn+'</td><td data-l="Core" class="r num">'+money(p.core[r.mi])+'</td><td data-l="Excursions" class="r num">'+money(p.ex[r.mi])+'</td><td data-l="Sends" class="r num"><b>'+money(send)+'</b></td><td data-l="For">'+esc(why)+'</td><td data-l="Group fund" class="r num">'+(r.bal<0?'<span class="tag bad">Short '+money(-r.bal)+'</span>':money(r.bal))+'</td></tr>'}).join('')+
+   '<tr><td data-l="Total"><b>Total</b></td><td data-l="Core" class="r num"><b>'+money(p.core.reduce((a,b)=>a+b,0))+'</b></td><td data-l="Excursions" class="r num"><b>'+money(p.exTot)+'</b></td><td data-l="Sends" class="r num"><b>'+money(p.core.reduce((a,b)=>a+b,0)+p.exTot)+'</b></td><td data-l="Includes">Core includes insurance, about '+money(p.ins)+'</td><td></td></tr></tbody>';
+  let nx=S.rows.find(r=>r.mi>=Math.max(curMi,0)&&(p.core[r.mi]+p.ex[r.mi])>0);
+  $('#nextPay').innerHTML=nx?'<small>Next payment for '+esc(MEMBERS.find(m=>m.id===dueWho).name)+'</small><div class="v num">'+money(p.core[nx.mi]+p.ex[nx.mi])+'</div><p style="margin:.4em 0 0">Venmo to Priscilla in '+nx.mn+' 2027</p><p><small>'+esc(FOR[nx.mi])+'</small></p><p style="margin-top:12px"><small>Core share with insurance: <b>'+money(p.share)+'</b> of the $1,500 cap'+(S.W.confirmed?'':'. Excursion amounts are based on the current vote leaders.')+'</small></p>':'<div class="v">All paid</div>';
+}
+$('#dueWho').addEventListener('click',e=>{const b=e.target.closest('button[data-dw]');if(b){dueWho=b.dataset.dw;renderDues()}});
+function renderCosts(){
+  const c=plan.costs;
+  const f=(id,l,v)=>'<label for="'+id+'">'+l+'<input type="number" min="0" step="0.01" inputmode="decimal" id="'+id+'" value="'+v+'"></label>';
+  $('#costs').innerHTML=f('cAir','Airfare, 3 adults ($)',c.air)+f('cRoom','Riu room, 5 nights ($)',c.room)+f('cTr','Airport transfer ($)',c.transfer)+MEMBERS.map(m=>f('cIns-'+m.id,m.name+'\'s insurance ($)',c.ins[m.id])).join('')+f('mJan','Jan dues each ($)',plan.monthly.jan)+f('mFeb','Feb dues each ($)',plan.monthly.feb)+f('mMar','Mar dues each ($)',plan.monthly.mar)+
+   '<label for="finBy">Excursions paid off by<select id="finBy"><option value="sep"'+(plan.finishBy!=='aug'?' selected':'')+'>Sept 10 (May–Sept)</option><option value="aug"'+(plan.finishBy==='aug'?' selected':'')+'>Aug 31 (May–Aug)</option></select></label>';
+  renderBudget();
+}
+function renderBudget(){
+  const S=schedule();const c=plan.costs;const core=cents(c.air)+cents(c.room)+cents(c.transfer);const ins=MEMBERS.reduce((s,m)=>s+cents(c.ins[m.id]),0);const tot=core+ins;const cap=450000;
+  $('#hDues').textContent=money(S.shares[0]);
+  $('#budget').innerHTML='<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><b>Group total '+money(tot)+' of the $4,500 cap</b><span class="num">'+(tot<=cap?money(cap-tot)+' under':'<span class="tag bad">'+money(tot-cap)+' over</span>')+'</span></div><div class="meter"><i style="width:'+Math.min(100,tot/cap*100)+'%"></i></div><p class="small">Per member: '+MEMBERS.map((m,i)=>esc(m.name)+' '+money(S.shares[i])).join(' · ')+'. Each share includes that member\'s insurance.</p>';
+}
+$('#costs').addEventListener('input',()=>{
+  const g=id=>Math.max(0,parseFloat($('#'+id).value)||0);
+  plan.costs.air=g('cAir');plan.costs.room=g('cRoom');plan.costs.transfer=g('cTr');MEMBERS.forEach(m=>plan.costs.ins[m.id]=g('cIns-'+m.id));
+  plan.monthly={jan:g('mJan'),feb:g('mFeb'),mar:g('mMar')};plan.v=2;plan.finishBy=$('#finBy').value;
+  renderBudget();renderDues();renderChecklist();$('#costStatus').textContent='Not saved yet';
+});
+$('#saveCosts').addEventListener('click',()=>savePlan($('#costStatus'),'Costs saved.','Updated the trip costs. Your share is now '+money(schedule().shares[0])+' or close to it.'));
+
+/* ---------- checklist ---------- */
+function checkRows(){
+  const c=plan.costs;const S=schedule();const exAll=MEMBERS.reduce((s,m)=>s+S.per[m.id].exTot,0);
+  return [
+   ['air','Southwest airfare, 3 adults',cents(c.air),'Feb 28, 2027','Recheck the fare first, since it changes daily. Carry-on only.',new Date(2027,1,28)],
+   ['ins','Travel insurance for all 3',S.insA+S.insB,'Feb 28 · Apr 30, 2027','About '+money(S.insA)+' with the flights by Feb 28, then '+money(S.insB)+' when the room and transfer are added by Apr 30. Buy it the same day as the flights so hurricane coverage applies.',new Date(2027,1,28)],
+   ['room','Riu Family Room, 5 nights',cents(c.room),'Apr 30, 2027','Pay now, later, or at the hotel. Confirm the deposit and balance dates, and ask about the April 2027 tax change.',new Date(2027,3,30)],
+   ['transfer','Private airport transfer (Sun Vibes)',cents(c.transfer),'Apr 30, 2027','Confirm it\'s round trip, Sept 21 and 26, for 3 people, and how they take payment.',new Date(2027,3,30)],
+   ['exc','Winning excursions',exAll,plan.finishBy==='aug'?'Aug 31, 2027':'Sept 10, 2027','Book after the vote, for 3 adults. The catamaran is non-refundable.',plan.finishBy==='aug'?new Date(2027,7,31):new Date(2027,8,10)],
+   ['recon','Final reconciliation',null,'Sept 10, 2027','Everything paid or reserved, passports valid, online check-in done.',new Date(2027,8,10)]
+  ];
+}
+function renderChecklist(){
+  const rows=checkRows();
+  const ST=[['todo','Not started'],['reserved','Reserved, charge later'],['paid','Paid']];
+  const opt=id=>{const v=plan.status[id]||'todo';return '<select id="st-'+id+'" data-st="'+id+'" aria-label="Status">'+ST.map(o=>'<option value="'+o[0]+'"'+(v===o[0]?' selected':'')+'>'+o[1]+'</option>').join('')+'</select>'};
+  $('#checkList').innerHTML=rows.map(r=>{const v=plan.status[r[0]]||'todo';const pd=plan.paid[r[0]];
+    return '<div class="citem '+v+'"><div class="row1"><button type="button" class="box" data-box="'+r[0]+'" aria-pressed="'+(v==='paid')+'" aria-label="Mark '+esc(r[1])+' as paid">'+(v==='paid'?'✓':v==='reserved'?'•':'')+'</button><span class="nm">'+esc(r[1])+'</span><span class="dots"></span><span class="pr num">'+(r[2]===null?'–':money(r[2]))+'</span></div><p class="meta">Money ready by <b>'+r[3]+'</b></p><p>'+esc(r[4])+'</p>'+
+      '<div class="crow">'+opt(r[0])+(r[2]===null?'':'<label class="paidin">Paid so far $<input type="number" min="0" step="0.01" inputmode="decimal" id="pd-'+r[0]+'" data-pd="'+r[0]+'" value="'+(pd!=null?pd:'')+'" placeholder="0.00"></label>')+'</div></div>'}).join('');
+  const due=rows.filter(r=>r[2]!==null);const tot=due.reduce((s,r)=>s+r[2],0);const paidC=due.reduce((s,r)=>s+Math.min(r[2],cents(plan.paid[r[0]]||0)),0);
+  const cnt=k=>rows.filter(r=>(plan.status[r[0]]||'todo')===k).length;const paid=cnt('paid'),res=cnt('reserved');
+  const next=rows.find(r=>(plan.status[r[0]]||'todo')==='todo');const t=new Date();const today=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+  const days=d=>Math.ceil((d-today)/864e5);
+  $('#checkSum').innerHTML='<div class="gl"><b class="num">'+paid+'</b><span>paid</span></div><div class="gl"><b class="num">'+res+'</b><span>reserved</span></div><div class="gl"><b class="num">'+(rows.length-paid-res)+'</b><span>to go</span></div>'+
+    '<p class="meta" style="margin-top:12px">Money paid so far</p><p class="nx num">'+money(paidC)+' <span style="font-family:Figtree,sans-serif;font-size:14px;color:#6a5a48">of '+money(tot)+'</span></p>'+
+    '<div class="meter"><i style="width:'+(tot?paidC/tot*100:0)+'%"></i></div><p>'+money(Math.max(0,tot-paidC))+' still to pay</p>'+
+    (next?'<p class="meta" style="margin-top:12px">Next up</p><p class="nx">'+esc(next[1])+'</p><p>Money ready by '+next[3]+(days(next[5])>0?' · '+days(next[5])+' days from today':'')+'</p>':'<p class="nx">Everything is paid or reserved.</p>')+
+    '<p class="meta" style="margin-top:12px">Final reconciliation</p><p>Sept 10, 2027'+(days(new Date(2027,8,10))>0?' · '+days(new Date(2027,8,10))+' days away':'')+'</p>';
+}
+$('#checkList').addEventListener('click',e=>{const b=e.target.closest('[data-box]');if(!b)return;const id=b.dataset.box;const cur=plan.status[id]||'todo';
+  const nm=(checkRows().find(x=>x[0]===id)||[,id])[1];
+  if(cur==='paid'){plan.status[id]='todo';delete plan.paid[id]}else{plan.status[id]='paid';const r=checkRows().find(x=>x[0]===id);if(r&&r[2]!==null&&!(plan.paid[id]>0))plan.paid[id]=r[2]/100}
+  savePlan($('#statusStatus'),'Saved.',cur==='paid'?'Checklist: '+nm+' unchecked (back to not started)':'Checklist: '+nm+' marked paid')});
+$('#checkList').addEventListener('change',e=>{const t=e.target;
+  const nm=id=>(checkRows().find(x=>x[0]===id)||[,id])[1];const SL={todo:'not started',reserved:'reserved, charge later',paid:'paid'};
+  if(t.dataset.st){plan.status[t.dataset.st]=t.value;if(t.value==='todo')delete plan.paid[t.dataset.st];savePlan($('#statusStatus'),'Saved.','Checklist: '+nm(t.dataset.st)+' is now '+SL[t.value])}
+  if(t.dataset.pd){const v=parseFloat(t.value);if(v>0)plan.paid[t.dataset.pd]=Math.round(v*100)/100;else delete plan.paid[t.dataset.pd];savePlan($('#statusStatus'),'Saved.','Checklist: '+nm(t.dataset.pd)+', paid so far '+money(cents(v>0?v:0)))}});
+
+/* ---------- misc ---------- */
+$('#srcList').innerHTML=SOURCES.map(s=>'<li><a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a></li>').join('');
+document.querySelectorAll('.c3 img').forEach(im=>{const ok=()=>im.parentElement.classList.remove('noimg');if(im.complete&&im.naturalWidth)ok();im.addEventListener('load',ok)});
+const hi=$('#heroImg');const heroOk=()=>{$('#top').classList.remove('noimg');$('#heroCredit').textContent='Photo: RIU Hotels & Resorts'};if(hi.complete&&hi.naturalWidth)heroOk();hi.addEventListener('load',heroOk);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* intro: plane enters from backstage, exits stage right, re-enters downstage right and wipes in page one */
+const intro=$('#intro'),plane=$('#iplane'),ibg=$('#ibg');let introDone=false,introRaf=0;
+(function(){const a=new Image();a.onload=()=>{ibg.style.backgroundImage='url("img/council-sky.jpg")'};a.onerror=()=>{const b=new Image();b.onload=()=>{ibg.style.backgroundImage='url("img/council-sky.png")'};b.onerror=()=>{ibg.style.backgroundImage='url("img/council-hero.jpg")'};b.src='img/council-sky.png'};a.src='img/council-sky.jpg'})();
+function endIntro(){if(introDone)return;introDone=true;cancelAnimationFrame(introRaf);intro.classList.add('gone');plane.classList.add('gone');intro.style.clipPath='';document.body.classList.remove('lock');document.body.classList.add('landed')}
+const easeIO=t=>t<.5?4*t*t*t:1-((-2*t+2)**3)/2,easeIn=t=>t*t*t,lerp=(a,b,t)=>a+(b-a)*t;
+function runIntro(planeOk){
+  const T0=performance.now(),P1=2300,GAP=500,P2=2600,END=P1+GAP+P2+200;
+  const tick=now=>{
+    const t=now-T0,vw=innerWidth,vh=innerHeight,pw=plane.offsetWidth||vw;
+    if(planeOk&&t<P1){ /* upstage, far and small, flying toward stage right (audience left) and growing */
+      const q=t/P1,e=easeIn(q);const s=lerp(.06,1.05,e);
+      const x=lerp(vw*.62,-pw*.75,e),y=lerp(vh*.3,vh*.44,e);
+      plane.style.opacity=String(Math.min(1,q*5));plane.style.filter='blur('+lerp(1.6,0,q).toFixed(2)+'px) drop-shadow(0 30px 30px rgba(0,20,30,.35))';
+      plane.style.transform='translate('+(x-pw/2)+'px,'+(y-pw*.16)+'px) scale('+s.toFixed(3)+') rotate('+lerp(-2,-9,e).toFixed(2)+'deg)';
+    }else if(planeOk&&t<P1+GAP){plane.style.opacity='0';if(t>P1+GAP*.4)$('#imsgT').textContent='Now arriving: Montego Bay'}
+    else if(t<P1+GAP+P2){ /* downstage, close, crossing from stage right; the page appears behind it */
+      const q=planeOk?(t-P1-GAP)/P2:(t-P1-GAP)/P2,e=easeIO(Math.max(0,q));
+      const s=1.25,x=lerp(-pw*.7,vw+pw*.7,e),y=vh*.56;
+      if(planeOk){plane.style.opacity='1';plane.style.filter='blur(.6px) drop-shadow(0 40px 40px rgba(0,20,30,.4))';
+        plane.style.transform='translate('+(x-pw/2)+'px,'+(y-pw*.16)+'px) scale('+(-s)+','+s+') rotate('+lerp(4,-2,e).toFixed(2)+'deg)';}
+      const tail=Math.max(0,Math.min(vw,x-pw*s*.5));intro.style.clipPath='inset(0 0 0 '+tail+'px)';
+      if(tail>=vw)document.body.classList.add('landed');
+    }else{endIntro();return}
+    introRaf=requestAnimationFrame(tick)};
+  introRaf=requestAnimationFrame(tick);
+}
+if(RM){endIntro()}
+else{document.body.classList.add('lock');$('#skipIntro').addEventListener('click',endIntro);
+  let started=false;const go=ok=>{if(started)return;started=true;runIntro(ok)};
+  if(plane.complete&&plane.naturalWidth)go(true);else{plane.addEventListener('load',()=>go(true));plane.addEventListener('error',()=>go(false));setTimeout(()=>go(plane.naturalWidth>0),2500)}}
+
+/* floating menu */
+const fab=$('#fab'),drawer=$('#drawer');
+const closeDrawer=()=>{drawer.hidden=true;fab.setAttribute('aria-expanded','false')};
+fab.addEventListener('click',()=>{const open=drawer.hidden;drawer.hidden=!open;fab.setAttribute('aria-expanded',String(open));if(open)drawer.querySelector('a').focus()});
+drawer.addEventListener('click',e=>{if(e.target.closest('a'))closeDrawer()});
+document.querySelectorAll('[data-room]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();closeDrawer();openHall(a)}));
+
+/* venue arrival: black car pulls up, then the lobby, then around the resort */
+const arrive=$('#arrive'),car=$('#car'),ent=$('#ent'),lob=$('#lob'),shade=$('#shade'),cards=[...document.querySelectorAll('.c3')],flyT=$('#flyT'),flyS=$('#flyS'),seeBtn=$('#seeRoom'),replayBtn=$('#replay');
+const cl=(x)=>Math.max(0,Math.min(1,x)),ease=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2,easeOut=t=>1-(1-t)**3;
+let carOk=false,arrRaf=0,lastPhase='';
+car.addEventListener('load',()=>{carOk=true});if(car.complete&&car.naturalWidth)carOk=true;
+ent.addEventListener('error',()=>{ent.src='img/council-hero.jpg';$('#arrCred').textContent='Photos: RIU Hotels & Resorts'});
+lob.addEventListener('error',()=>{lob.src='img/council-pools.jpg'});
+function setPhase(ph){if(ph===lastPhase)return;lastPhase=ph;
+  if(ph==='a'){flyT.textContent='Your car has arrived';flyS.textContent='Private transfer from MBJ, about 10 minutes'}
+  if(ph==='b'){flyT.textContent='Welcome to Hotel Riu Montego Bay';flyS.textContent='Adults-only, all-inclusive, right on the beach'}
+  if(ph==='c'){flyT.textContent='Around the resort';flyS.textContent='The beach, the swim-up bar, RiuFit and the view from above'}}
+function arrFrame(t){
+  const W=arrive.clientWidth,cw=car.offsetWidth||W*.7;
+  const DRIVE=3200,LOBBY=4300,CARDS=6000;
+  // car
+  if(carOk){const q=cl(t/DRIVE),e=easeOut(q);const x=(W+40)+(W/2-cw/2-(W+40))*e;const bob=q>=1?Math.sin(cl((t-DRIVE)/500)*Math.PI)*-3:0;
+    car.style.opacity=String(1-cl((t-LOBBY)/700));car.style.transform='translate('+x.toFixed(1)+'px,'+bob.toFixed(1)+'px)';car.style.filter='blur('+(2.2*(1-e)).toFixed(2)+'px) drop-shadow(0 22px 16px rgba(0,0,0,.5))'}
+  else car.style.opacity='0';
+  ent.style.transform='scale('+(1.08-.08*easeOut(cl(t/DRIVE))).toFixed(4)+')';
+  const lq=ease(cl((t-LOBBY)/900));lob.style.opacity=String(lq);lob.style.transform='scale('+(1.12-.12*lq).toFixed(4)+')';
+  shade.style.background='rgba(4,30,30,'+(cl((t-CARDS+600)/800)*.55).toFixed(3)+')';
+  cards.forEach((c,i)=>{const q=ease(cl((t-(CARDS+i*450))/700));const side=i%2?1:-1;
+    c.style.transform='translate3d(0,0,'+(-1600*(1-q)).toFixed(0)+'px) rotateY('+(side*40*(1-q)).toFixed(1)+'deg)';c.style.opacity=String(q)});
+  setPhase(t<LOBBY?'a':t<CARDS?'b':'c');
+  const done=t>CARDS+4*450+500;seeBtn.classList.toggle('show',done);replayBtn.classList.toggle('show',done);
+  return done;
+}
+function playArrival(){cancelAnimationFrame(arrRaf);lastPhase='';
+  if(RM){arrFrame(1e6);return}
+  const T0=performance.now();const tick=now=>{if(!arrFrame(now-T0))arrRaf=requestAnimationFrame(tick)};arrRaf=requestAnimationFrame(tick)}
+replayBtn.addEventListener('click',playArrival);
+function flyFrame(){}
+let flyRaf=0;addEventListener('scroll',()=>{if(!flyRaf)flyRaf=requestAnimationFrame(()=>{flyRaf=0;fab.classList.toggle('show',!document.getElementById('top').hidden?scrollY>innerHeight*.7:true)})},{passive:true});
+
+
+/* ---------- dues wallet ---------- */
+const wfx=$('#walletfx'),wal=$('#wallet');let wTimers=[];
+function endWallet(){wTimers.forEach(clearTimeout);wTimers=[];wfx.classList.add('out');document.body.classList.remove('lock');$('#dues').classList.add('reveal');setTimeout(()=>{wfx.hidden=true},900)}
+function playWallet(){if(RM)return;wTimers.forEach(clearTimeout);wTimers=[];
+  $('#dues').classList.remove('reveal');const S=schedule();$('#wAmt').textContent=money(S.shares[0]);
+  wfx.hidden=false;wfx.classList.remove('out','cap');wal.className='wallet';void wal.offsetWidth;document.body.classList.add('lock');
+  const at=(ms,f)=>wTimers.push(setTimeout(f,ms));
+  at(60,()=>wal.classList.add('grow'));at(700,()=>wfx.classList.add('cap'));
+  at(1500,()=>wal.classList.add('open'));at(1500,()=>{$('#wcap').textContent='Your dues, member by member'});
+  at(2600,()=>wal.classList.add('cards'));at(3900,endWallet)}
+$('#skipWallet').addEventListener('click',endWallet);$('#replayWallet').addEventListener('click',playWallet);
+
+/* pages: page one is the hero + motions; every other section is its own page */
+const PAGES=[{k:'home',ids:['top','motions'],name:'Page one'},{k:'venue',ids:['venue'],name:'The venue'},{k:'agenda',ids:['agenda','excursions'],name:'Agenda & excursion menu',book:0},{k:'dues',ids:['dues'],name:'Dues'},{k:'checklist',ids:['agenda'],name:'Checklist',book:2},{k:'minutes',ids:['agenda'],name:'Minutes & sources',book:3}];
+PAGES.forEach((pg,i)=>{const last=document.getElementById(pg.ids[pg.ids.length-1]);const nx=PAGES[i+1],pv=PAGES[i-1];
+  const bar=document.createElement('div');bar.className='pager band';
+  bar.innerHTML='<div class="wrap pager-in">'+(pv?'<a class="btn ghost" href="#'+(pv.k==='home'?'top':pv.k)+'">‹ '+esc(pv.name)+'</a>':'<span></span>')+(nx?'<a class="btn" href="#'+nx.k+'">Next: '+esc(nx.name)+' ›</a>':'<a class="btn" href="#top">Back to page one</a>')+'</div>';
+  last.after(bar);pg.bar=bar});
+let prevPage='';
+function route(){
+  const id=(location.hash||'#top').slice(1);
+  const pg=PAGES.find(p=>p.ids.includes(id)||p.k===id)||PAGES[0];
+  const allIds=[...new Set(PAGES.flatMap(p=>p.ids))];allIds.forEach(x=>document.getElementById(x).hidden=!pg.ids.includes(x));PAGES.forEach(p=>p.bar.hidden=p!==pg);
+  const target=document.getElementById(pg.book!==undefined?'agenda':(pg.ids.includes(id)?id:pg.ids[0]));
+  if(pg.k==='venue'&&prevPage!=='venue')playArrival();
+  if(pg.k==='dues'&&prevPage!=='dues')playWallet();
+  curPage=pg.k;
+  if(pg.book!==undefined){const t=pg.k==='agenda'?(id==='excursions'?1:0):pg.book;const wasBook=PAGES.some(p=>p.k===prevPage&&p.book!==undefined);if(wasBook)goSpread(t);else playBook(t)}
+  prevPage=pg.k;
+  requestAnimationFrame(()=>{if(target&&target.id!=='top'&&!(pg.k!=='home'&&target.id===pg.ids[0]))target.scrollIntoView();else window.scrollTo(0,0);flyFrame();fab.classList.toggle('show',pg.k!=='home'||scrollY>innerHeight*.7)});
+}
+addEventListener('hashchange',route);route();
+
+/* hallway */
+const ROOM=['img/council-room-1.jpg','img/council-room-2.jpg','img/council-room-3.jpg'];
+const roomOk=[];let hallOpener=null,hallTimers=[];
+ROOM.forEach((u,i)=>{const im=new Image();im.onload=()=>{roomOk[i]=true;renderThumbs()};im.src=u});
+const hall=$('#hall'),corr=$('#corr'),rv=$('#roomview');
+function renderThumbs(){const ok=ROOM.filter((u,i)=>roomOk[i]);
+  $('#rvThumbs').innerHTML=ok.map((u,i)=>'<button type="button" data-ri="'+i+'" aria-pressed="'+(i===0)+'" aria-label="Room photo '+(i+1)+'"><img src="'+u+'" alt=""></button>').join('');
+  const main=document.querySelector('.rv-main');if(ok.length){$('#rvImg').src=ok[0];main.classList.remove('empty')}else main.classList.add('empty')}
+$('#rvThumbs').addEventListener('click',e=>{const b=e.target.closest('button[data-ri]');if(!b)return;const ok=ROOM.filter((u,i)=>roomOk[i]);$('#rvImg').src=ok[+b.dataset.ri];[...$('#rvThumbs').children].forEach(x=>x.setAttribute('aria-pressed',String(x===b)))});
+$('#rvPrev').addEventListener('click',()=>stepRoom(-1));$('#rvNext').addEventListener('click',()=>stepRoom(1));
+function stepRoom(d){const bs=[...$('#rvThumbs').children];if(!bs.length)return;let i=bs.findIndex(b=>b.getAttribute('aria-pressed')==='true');i=(i+d+bs.length)%bs.length;bs[i].click()}
+function buildHall(){
+  const W=Math.min(innerWidth*.96,760),H=Math.min(innerHeight*.8,560),D=2800,DW=W*.36,DH=H*.8;
+  const pl=(cls,w,h,t,extra)=>{const st=(extra||'').match(/style="([^"]*)"/);return '<div class="pl '+cls+'" style="width:'+w+'px;height:'+h+'px;transform:'+t+(st?';'+st[1]:'')+'"></div>'};
+  const ok=ROOM.find((u,i)=>roomOk[i]);
+  const N=14,seg=D/N;let segs='';
+  for(let k=0;k<N;k++){const z=-k*seg;
+    segs+=pl('floor',W,seg+1,'translate3d('+(-W/2)+'px,'+(H/2)+'px,'+z+'px) rotateX(-90deg)',' style="background-position:0 0,0 '+(-k*seg)+'px"');
+    segs+=pl('ceil',W,seg+1,'translate3d('+(-W/2)+'px,'+(-H/2)+'px,'+z+'px) rotateX(-90deg)',' style="background-position:0 '+(-k*seg)+'px,0 0"');
+    segs+=pl('wall',seg+1,H,'translate3d('+(-W/2)+'px,'+(-H/2)+'px,'+z+'px) rotateY(90deg)',' style="background-position:'+(-k*seg)+'px 0,'+(-k*seg)+'px 100%,0 0"');
+    segs+=pl('wall',seg+1,H,'translate3d('+(W/2)+'px,'+(-H/2)+'px,'+z+'px) rotateY(90deg)',' style="background-position:'+(-k*seg)+'px 0,'+(-k*seg)+'px 100%,0 0"');}
+  corr.innerHTML=segs+
+    pl('endw',(W-DW)/2,H,'translate3d('+(-W/2)+'px,'+(-H/2)+'px,'+(-D)+'px)')+
+    pl('endw',(W-DW)/2,H,'translate3d('+(DW/2)+'px,'+(-H/2)+'px,'+(-D)+'px)')+
+    pl('endw',DW,H-DH,'translate3d('+(-DW/2)+'px,'+(-H/2)+'px,'+(-D)+'px)')+
+    pl('roompic',W*1.7,H*1.7,'translate3d('+(-W*.85)+'px,'+(-H*.75)+'px,'+(-D-420)+'px)',ok?' style-bg="1"':'')+
+    '<div class="pl" style="transform:translate3d('+(-DW/2)+'px,'+(H/2-DH)+'px,'+(-D+1)+'px);width:'+DW+'px;height:'+DH+'px;transform-style:preserve-3d"><div class="door" id="door" style="width:100%;height:100%"><b>The Council</b><i></i></div></div>';
+  const rp=corr.querySelector('.roompic');if(ok)rp.style.backgroundImage='url("'+ok+'")';
+  return{H,D};
+}
+function clearHall(){hallTimers.forEach(clearTimeout);hallTimers=[];cancelAnimationFrame(typeof hallRaf==='number'?hallRaf:0)}
+/* photo hallway walk */
+const HALL={src:'img/council-hall.jpg',door:[47.35,35.5,4.34,13.6],
+  plaques:[[17.5,33,'3015',-1,1],[31.9,36.5,'3017',-1,.42],[37.3,39,'3019',-1,.24],[40.4,40.3,'3021',-1,.15],[82.3,33,'3016',1,1],[68,36.5,'3018',1,.42],[62.3,39,'3020',1,.24],[59.3,40.3,'3022',1,.15]]};
+let hallPhotoOk=false;const hp=new Image();hp.onload=()=>{hallPhotoOk=true};hp.src=HALL.src;
+function layoutHall(){
+  const vw=innerWidth,vh=innerHeight;let w=Math.max(vw,vh*16/9),h=w*9/16;
+  const sc=$('#hscene');sc.style.width=w+'px';sc.style.height=h+'px';sc.style.marginLeft=(-w/2)+'px';sc.style.marginTop=(-h/2)+'px';sc.style.fontSize=(w/100)+'px';
+  const [dx,dy,dw,dh]=HALL.door;const ed=$('#edoor');ed.style.left=dx+'%';ed.style.top=dy+'%';ed.style.width=dw+'%';ed.style.height=dh+'%';
+  const leaf=ed.querySelector('.leaf');leaf.style.backgroundImage='url("'+HALL.src+'")';leaf.style.backgroundSize=w+'px '+h+'px';leaf.style.backgroundPosition=(-dx/100*w)+'px '+(-dy/100*h)+'px';
+  const ok=ROOM.find((u,i)=>roomOk[i]);if(ok)ed.querySelector('.room').style.backgroundImage='url("'+ok+'")';
+  return{w,h,vh};
+}
+function buildPlaques(){$('#plqs').innerHTML=HALL.plaques.map(p=>'<span class="plq" style="left:'+p[0]+'%;top:'+p[1]+'%;font-size:'+p[4].toFixed(2)+'em;width:3em;height:1.35em;margin:-.675em 0 0 -1.5em;transform:skewY('+(p[3]*-15)+'deg) scaleX(.78)">'+p[2]+'</span>').join('')}
+buildPlaques();
+let hallRaf=0;
+function walkPhoto(){
+  cancelAnimationFrame(hallRaf);rv.classList.remove('show');$('#hcap').hidden=false;
+  $('#hphoto').classList.add('on');$('#corr').style.display='none';
+  const {h,vh}=layoutHall();const leaf=$('#edoor .leaf');leaf.style.transition='none';leaf.style.transform='rotateY(0deg)';void leaf.offsetWidth;leaf.style.transition='';
+  const S1=Math.min(5,(vh*.62)/(HALL.door[3]/100*h)),S2=S1*3.2,sc=$('#hscene');
+  const WALK=3600,OPEN=WALK+300,THROUGH=OPEN+1300,END=THROUGH+1300;const T0=performance.now();let opened=false;
+  const tick=now=>{const t=now-T0;let s,bob=0;
+    if(t<WALK){const q=t/WALK,e=q<.5?2*q*q:1-((-2*q+2)**2)/2;s=1+(S1-1)*e;bob=Math.sin(q*Math.PI*7)*.004*(1-q)}
+    else if(t<THROUGH){s=S1;if(!opened&&t>OPEN){opened=true;leaf.style.transform='rotateY(85deg)';$('#hcap').textContent='Welcome home, Council'}}
+    else{const q=Math.min(1,(t-THROUGH)/1300),e=q*q;s=S1+(S2-S1)*e;if(q>.55)rv.classList.add('show')}
+    sc.style.transform='translateY('+(bob*100).toFixed(3)+'%) scale('+s.toFixed(4)+')';
+    if(t<END)hallRaf=requestAnimationFrame(tick);else{rv.classList.add('show');$('#hcap').hidden=true}};
+  hallRaf=requestAnimationFrame(tick);
+}
+function walk(){
+  if(hallPhotoOk&&!RM){clearHall();walkPhoto();return}
+  $('#hphoto').classList.remove('on');$('#corr').style.display='';
+  clearHall();rv.classList.remove('show');$('#hcap').hidden=false;
+  if(RM){rv.classList.add('show');return}
+  const {H,D}=buildHall();const door=$('#door');
+  corr.style.transition='none';corr.style.transform='translateZ(0px)';void corr.offsetWidth;
+  corr.style.transition='transform 2.8s cubic-bezier(.45,.05,.3,1)';corr.style.transform='translateZ('+(D-H*1.05)+'px)';
+  hallTimers.push(setTimeout(()=>{door.style.transform='rotateY(100deg)';$('#hcap').textContent='Welcome home, Council'},2900));
+  hallTimers.push(setTimeout(()=>{corr.style.transition='transform 1.4s cubic-bezier(.5,0,.6,1)';corr.style.transform='translateZ('+(D+380)+'px)'},4000));
+  hallTimers.push(setTimeout(()=>{rv.classList.add('show');$('#hcap').hidden=true},4900));
+}
+function openHall(opener){hallOpener=opener||document.activeElement;hall.hidden=false;document.body.classList.add('lock');$('#hcap').textContent='Heading down the hall to our Family Room…';walk();$('#hallX').focus()}
+function closeHall(){clearHall();hall.hidden=true;document.body.classList.remove('lock');if(hallOpener&&hallOpener.focus)hallOpener.focus()}
+seeBtn.addEventListener('click',()=>openHall(seeBtn));
+$('#closeHall').addEventListener('click',closeHall);$('#hallX').addEventListener('click',closeHall);
+$('#walkAgain').addEventListener('click',()=>{$('#hcap').textContent='Heading down the hall to our Family Room…';walk()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(!hall.hidden)closeHall();else if(!drawer.hidden){closeDrawer();fab.focus()}}});
+const t0=new Date();const days=Math.ceil((new Date(2027,8,21)-new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()))/864e5);$('#hDays').textContent=days>0?days:'We\'re here';
+
+function renderAll(){renderCards();renderTally();renderChair();renderAgenda();renderDues();renderBudget();renderChecklist();renderJoin()}
+
+/* boot from local copies */
+const lp=ls.get('council-plan');if(lp)plan=cleanPlan(lp);
+const lb=ls.get('council-ballots');if(lb)MEMBERS.forEach(m=>{if(lb[m.id])ballots[m.id]=cleanBallot(lb[m.id])});
+const lm=ls.get('council-me');if(MEMBERS.some(m=>m.id===lm))me=lm;
+renderTabs();loadDraft();renderBallot();renderCosts();renderAll();
+
+/* ---------- motions ---------- */
+let confirmV=ls.get('council-confirm')||{};let changes=ls.get('council-changes2')||[];
+const VOTES=[['aye','Aye'],['nay','Nay'],['abstain','Abstain']];
+function cleanVote(v){return ['aye','nay','abstain'].includes(v)?v:''}
+const nameOf=id=>{const m=MEMBERS.find(x=>x.id===id);return m?m.name:'A member'};
+function left(ms){if(ms<=0)return 'closing now';const h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);return h>=24?Math.floor(h/24)+' day'+(h>=48?'s':'')+' '+(h%24)+' hr left':h>0?h+' hr '+m+' min left':m+' min left'}
+let skew=0;
+function renderMotions(){
+  $('#m1Votes').innerHTML=MEMBERS.map(m=>{const v=cleanVote(confirmV[m.id]);const mine=m.id===me&&!!TOKEN;return '<div class="mv"><b>'+m.name+(mine?' (you)':'')+'</b><div class="seg" role="group" aria-label="'+m.name+'\'s vote">'+VOTES.map(o=>'<button type="button" class="'+o[0]+'" data-mv="'+m.id+'" data-v="'+o[0]+'" aria-pressed="'+(v===o[0])+'"'+(mine?'':' disabled')+'>'+o[1]+'</button>').join('')+'</div></div>'}).join('');
+  const vs=MEMBERS.map(m=>cleanVote(confirmV[m.id]));const ayes=vs.filter(v=>v==='aye').length,nays=vs.filter(v=>v==='nay').length,inn=vs.filter(Boolean).length;
+  $('#m1Result').textContent=ayes===3?'Motion carried, 3–0. The 2027 Council Board Meeting is on!':nays?'Not carried yet: '+nays+' nay. Talk it through in the group chat or put a change on the floor.':inn+' of 3 votes in.';
+  const t=new Date();const dl=Math.ceil((new Date(2026,11,30)-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);
+  $('#m1Due').textContent=dl>0?'Due Dec 30, 2026 · '+dl+' day'+(dl>1?'s':'')+' left':dl===0?'Due today':'Voting closed Dec 30';
+  const now=Date.now()+skew;
+  const ST={open:['ok','On the floor'],carried:['h24','Carried'],failed:['bad','Did not carry']};
+  $('#chList').innerHTML=changes.length?changes.slice().sort((a,b)=>(a.status==='open'?0:1)-(b.status==='open'?0:1)||b.created-a.created).map(c=>{
+    const s=ST[c.status]||ST.open;const open=c.status==='open'&&c.closes>now;const myv=c.votes[me]||'';
+    const ay=Object.values(c.votes).filter(v=>v==='aye').length,ny=Object.values(c.votes).filter(v=>v==='nay').length;
+    const who=MEMBERS.map(m=>esc(m.name)+': '+(c.votes[m.id]?VOTES.find(v=>v[0]===c.votes[m.id])[1]:(open?'waiting':'no vote'))).join(' · ');
+    return '<div class="chg"><p><b>'+esc(nameOf(c.by))+'</b> moves: '+esc(c.text)+'</p><div class="row"><span class="tag '+s[0]+'">'+s[1]+(c.status!=='open'?' '+ay+'–'+ny:'')+'</span><span class="small">'+(open?left(c.closes-now)+' · closes '+new Date(c.closes).toLocaleString([], {weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'Closed')+'</span></div>'+
+     (open&&TOKEN?'<div class="mrow"><span class="small">Your vote</span><div class="seg" role="group" aria-label="Your vote on this motion">'+VOTES.map(o=>'<button type="button" class="'+o[0]+'" data-cm="'+c.id+'" data-v="'+o[0]+'" aria-pressed="'+(myv===o[0])+'">'+o[1]+'</button>').join('')+'</div></div>':'')+
+     '<p class="cvotes">'+who+'</p>'+(open&&(c.by===me||IS_CHAIR)?'<button class="ghost" data-wd="'+c.id+'" style="margin-top:6px">Withdraw</button>':'')+'</div>'}).join(''):'<p class="small" style="margin-top:12px">No changes on the floor yet.</p>';
+}
+function cleanChange(c){if(!c||typeof c.text!=='string'||!MEMBERS.some(m=>m.id===c.by))return null;const v={};if(c.votes)MEMBERS.forEach(m=>{const x=cleanVote(c.votes[m.id]);if(x)v[m.id]=x});return{id:Number(c.id),by:c.by,text:c.text.slice(0,400),votes:v,status:['open','carried','failed'].includes(c.status)?c.status:'open',created:Number(c.created)||0,closes:Number(c.closes)||0}}
+$('#m1Votes').addEventListener('click',async e=>{const b=e.target.closest('button[data-mv]');if(!b||b.disabled)return;const v=b.dataset.v;const old=confirmV[me];confirmV[me]=v;renderMotions();
+  try{applySnap(await api('confirm',{vote:v}))}catch(err){confirmV[me]=old;renderMotions();$('#m1Result').textContent=err.message}});
+$('#chAdd').addEventListener('click',async()=>{const text=$('#chText').value.trim();if(!text){$('#chStatus').textContent='Type the change first';return}
+  $('#chStatus').textContent='Putting it on the floor…';
+  try{applySnap(await api('motion',{text}));$('#chText').value='';$('#chStatus').textContent='On the floor. Everyone has been emailed, and voting is open for 3 days.'}catch(err){$('#chStatus').textContent=err.message}});
+$('#chList').addEventListener('click',async e=>{const b=e.target.closest('button[data-cm]');const w=e.target.closest('button[data-wd]');
+  try{if(b){const c=changes.find(x=>x.id===+b.dataset.cm);if(c){c.votes[me]=b.dataset.v;renderMotions()}applySnap(await api('vote',{motion:+b.dataset.cm,vote:b.dataset.v}))}
+      if(w&&confirm('Withdraw this motion?'))applySnap(await api('withdraw',{motion:+w.dataset.wd}))}
+  catch(err){$('#chStatus').textContent=err.message;poll()}});
+renderMotions();setInterval(renderMotions,60000);
+
+/* ---------- chair desk: emails + links ---------- */
+function renderDesk(){if(!IS_CHAIR)return;if(document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#memberDesk'))return;
+  $('#memberDesk').innerHTML=MEMBERS_SRV.map(m=>'<div class="deskrow"><b>'+esc(m.name)+'</b><input type="email" data-em="'+m.id+'" value="'+esc(m.email||'')+'" placeholder="Email for updates" aria-label="'+esc(m.name)+'\'s email"><button class="ghost" data-ln="'+m.id+'">Copy '+esc(m.name)+'\'s link</button></div>').join('')+'<p class="small">Each link is personal: whoever opens it votes as that person. Text each sister her own link.</p>'}
+$('#saveEmails').addEventListener('click',async()=>{const emails={};document.querySelectorAll('[data-em]').forEach(i=>emails[i.dataset.em]=i.value.trim());$('#emailStatus').textContent='Saving…';
+  try{applySnap(await api('emails',{emails}));$('#emailStatus').textContent='Emails saved.'}catch(err){$('#emailStatus').textContent=err.message}});
+$('#testEmail').addEventListener('click',async()=>{$('#emailStatus').textContent='Sending…';
+  try{const j=await api('test');$('#emailStatus').textContent=j.ok?'Test email sent to everyone with an email on file. Check your inbox.':'Email didn\'t send: '+String(j.detail||'').slice(0,160)}catch(err){$('#emailStatus').textContent=err.message}});
+$('#memberDesk').addEventListener('click',async e=>{const b=e.target.closest('button[data-ln]');if(!b)return;
+  try{const j=await api('links');const l=j.links.find(x=>x.id===b.dataset.ln);try{await navigator.clipboard.writeText(l.link);$('#emailStatus').textContent=l.name+'\'s link copied. Text it to her.'}catch(_){prompt('Copy '+l.name+'\'s link:',l.link)}}catch(err){$('#emailStatus').textContent=err.message}});
+
+/* ---------- shared data ---------- */
+let lastPlanJSON='';
+function applySnap(j){if(!j||!j.me)return;ONLINE=true;skew=(j.now||Date.now())-Date.now();
+  me=j.me;IS_CHAIR=!!j.chair;MEMBERS_SRV=j.members||[];
+  document.body.classList.toggle('viewer',!IS_CHAIR);document.body.classList.toggle('chair',IS_CHAIR);document.body.classList.remove('guest');$('#linkbar').hidden=true;
+  if(!applySnap.once){applySnap.once=true;dueWho=me;loadDraft();renderBallot()}
+  const nb={};MEMBERS.forEach(m=>{if(j.ballots&&j.ballots[m.id])nb[m.id]=cleanBallot(j.ballots[m.id])});ballots=nb;ls.set('council-ballots',ballots);
+  if(!$('#ballotStatus').textContent.startsWith('Not saved')){loadDraft();renderBallot()}
+  const o={};MEMBERS.forEach(m=>{if(j.confirm)o[m.id]=cleanVote(j.confirm[m.id])});confirmV=o;
+  changes=(j.motions||[]).map(cleanChange).filter(Boolean);ls.set('council-changes2',changes);
+  if(j.plan){const pj=JSON.stringify(j.plan);if(pj!==lastPlanJSON){lastPlanJSON=pj;const editing=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#costs,#checkList,#chairWinners');
+    if(!(IS_CHAIR&&editing)&&!(IS_CHAIR&&$('#costStatus').textContent==='Not saved yet')){plan=cleanPlan(j.plan);ls.set('council-plan',plan);chairDraft=null;renderCosts()}}}
+  renderAll();renderMotions();renderDesk();
+}
+async function poll(){if(!TOKEN||document.hidden)return;try{applySnap(await api('state'))}catch(err){if(/recognized/.test(err.message)){$('#linkbar').textContent=err.message;$('#linkbar').hidden=false}}}
+if(TOKEN){document.body.classList.add('viewer');poll();setInterval(poll,20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()})}
+else{document.body.classList.add('viewer','guest');$('#linkbar').hidden=false}
+}
+</script>
+</body>
+</html>
